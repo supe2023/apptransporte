@@ -1,0 +1,108 @@
+[2021-06-01 11:11:20] local.DEBUG: fecha2021-06-01 11:11:20  
+[2021-06-01 11:11:20] local.DEBUG: max nro_ordenlibertad generada4008  
+[2021-06-01 11:11:20] local.DEBUG: id_deposito a actualizar2493  
+[2021-06-01 11:11:20] local.DEBUG: update nro_ordenlibertad4008  
+[2021-06-01 11:11:20] local.DEBUG: notifica4008  
+[2021-06-01 11:27:22] local.DEBUG: fecha2021-06-01 11:27:22  
+[2021-06-01 11:27:22] local.DEBUG: max nro_ordenlibertad generada4009  
+[2021-06-01 11:27:22] local.DEBUG: id_deposito a actualizar2499  
+[2021-06-01 11:27:22] local.DEBUG: update nro_ordenlibertad4009  
+[2021-06-01 11:27:22] local.DEBUG: notifica4009  
+[2021-06-01 11:27:29] local.DEBUG: fecha2021-06-01 11:27:29  
+[2021-06-01 11:27:29] local.DEBUG: max nro_ordenlibertad generada4010  
+[2021-06-01 11:27:29] local.DEBUG: id_deposito a actualizar2495  
+[2021-06-01 11:27:29] local.DEBUG: update nro_ordenlibertad4010  
+[2021-06-01 11:27:29] local.DEBUG: notifica4010  
+[2021-06-01 11:27:34] local.DEBUG: fecha2021-06-01 11:27:34  
+[2021-06-01 11:27:34] local.DEBUG: max nro_ordenlibertad generada4011  
+[2021-06-01 11:27:34] local.DEBUG: id_deposito a actualizar2491  
+[2021-06-01 11:27:34] local.DEBUG: update nro_ordenlibertad4011  
+[2021-06-01 11:27:34] local.DEBUG: notifica4011  
+[2021-06-01 11:27:41] local.DEBUG: fecha2021-06-01 11:27:41  
+[2021-06-01 11:27:41] local.DEBUG: max nro_ordenlibertad generada4012  
+[2021-06-01 11:27:41] local.DEBUG: id_deposito a actualizar2485  
+[2021-06-01 11:27:41] local.DEBUG: update nro_ordenlibertad4012  
+[2021-06-01 11:27:41] local.DEBUG: notifica4012  
+[2021-06-01 11:47:31] local.DEBUG: extorno 00075137  
+[2021-06-01 12:19:09] local.DEBUG: pago registrado 672  
+[2021-06-01 12:59:08] local.DEBUG: pago registrado 673  
+[2021-06-01 13:11:45] local.DEBUG: pago registrado 674  
+[2021-06-01 13:15:26] local.DEBUG: pago registrado 675  
+[2021-06-01 13:43:40] local.DEBUG: pago registrado 676  
+[2021-06-01 13:55:28] local.DEBUG: fecha2021-06-01 13:55:28  
+[2021-06-01 13:55:28] local.DEBUG: max nro_ordenlibertad generada4013  
+[2021-06-01 13:55:28] local.DEBUG: id_deposito a actualizar2502  
+[2021-06-01 13:55:28] local.DEBUG: update nro_ordenlibertad4013  
+[2021-06-01 13:55:28] local.DEBUG: notifica4013  
+[2021-06-01 13:55:34] local.DEBUG: fecha2021-06-01 13:55:34  
+[2021-06-01 13:55:34] local.DEBUG: max nro_ordenlibertad generada4014  
+[2021-06-01 13:55:34] local.DEBUG: id_deposito a actualizar2498  
+[2021-06-01 13:55:34] local.DEBUG: update nro_ordenlibertad4014  
+[2021-06-01 13:55:34] local.DEBUG: notifica4014  
+[2021-06-01 13:55:40] local.DEBUG: fecha2021-06-01 13:55:40  
+[2021-06-01 13:55:40] local.DEBUG: max nro_ordenlibertad generada4015  
+[2021-06-01 13:55:40] local.DEBUG: id_deposito a actualizar2496  
+[2021-06-01 13:55:40] local.DEBUG: update nro_ordenlibertad4015  
+[2021-06-01 13:55:40] local.DEBUG: notifica4015  
+[2021-06-01 13:55:45] local.DEBUG: fecha2021-06-01 13:55:45  
+[2021-06-01 13:55:45] local.DEBUG: max nro_ordenlibertad generada4016  
+[2021-06-01 13:55:45] local.DEBUG: id_deposito a actualizar2494  
+[2021-06-01 13:55:45] local.DEBUG: update nro_ordenlibertad4016  
+[2021-06-01 13:55:45] local.DEBUG: notifica4016  
+[2021-06-01 13:55:50] local.DEBUG: fecha2021-06-01 13:55:50  
+[2021-06-01 13:55:50] local.DEBUG: max nro_ordenlibertad generada4017  
+[2021-06-01 13:55:50] local.DEBUG: id_deposito a actualizar2479  
+[2021-06-01 13:55:50] local.DEBUG: update nro_ordenlibertad4017  
+[2021-06-01 13:55:50] local.DEBUG: notifica4017  
+[2021-06-01 14:06:53] local.DEBUG: extorno 00075564  
+[2021-06-01 14:09:09] local.DEBUG: pago registrado 677  
+[2021-06-01 14:38:56] local.DEBUG: pago registrado 678  
+[2021-06-01 14:43:33] local.DEBUG: pago registrado 679  
+[2021-06-01 15:51:49] local.DEBUG: pago registrado 680  
+[2021-06-01 21:48:20] local.ERROR: Undefined property: App\Http\Controllers\Fraccionamiento\FraccionamientoWebController::$fraccionamiento {"exception":"[object] (ErrorException(code: 0): Undefined property: App\\Http\\Controllers\\Fraccionamiento\\FraccionamientoWebController::$fraccionamiento at /var/www/html/apictc/app/Http/Controllers/Fraccionamiento/FraccionamientoWebController.php:352)
+[stacktrace]
+#0 /var/www/html/apictc/app/Http/Controllers/Fraccionamiento/FraccionamientoWebController.php(352): Illuminate\\Foundation\\Bootstrap\\HandleExceptions->handleError()
+#1 [internal function]: App\\Http\\Controllers\\Fraccionamiento\\FraccionamientoWebController->enviarSolicitud()
+#2 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Controller.php(54): call_user_func_array()
+#3 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/ControllerDispatcher.php(45): Illuminate\\Routing\\Controller->callAction()
+#4 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Route.php(219): Illuminate\\Routing\\ControllerDispatcher->dispatch()
+#5 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Route.php(176): Illuminate\\Routing\\Route->runController()
+#6 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Router.php(681): Illuminate\\Routing\\Route->run()
+#7 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(130): Illuminate\\Routing\\Router->Illuminate\\Routing\\{closure}()
+#8 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Middleware/SubstituteBindings.php(41): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#9 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Illuminate\\Routing\\Middleware\\SubstituteBindings->handle()
+#10 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/VerifyCsrfToken.php(77): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#11 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Illuminate\\Foundation\\Http\\Middleware\\VerifyCsrfToken->handle()
+#12 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/View/Middleware/ShareErrorsFromSession.php(49): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#13 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Illuminate\\View\\Middleware\\ShareErrorsFromSession->handle()
+#14 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Session/Middleware/StartSession.php(56): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#15 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Illuminate\\Session\\Middleware\\StartSession->handle()
+#16 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Cookie/Middleware/AddQueuedCookiesToResponse.php(37): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#17 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Illuminate\\Cookie\\Middleware\\AddQueuedCookiesToResponse->handle()
+#18 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Cookie/Middleware/EncryptCookies.php(67): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#19 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Illuminate\\Cookie\\Middleware\\EncryptCookies->handle()
+#20 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(105): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#21 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Router.php(683): Illuminate\\Pipeline\\Pipeline->then()
+#22 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Router.php(658): Illuminate\\Routing\\Router->runRouteWithinStack()
+#23 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Router.php(624): Illuminate\\Routing\\Router->runRoute()
+#24 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Router.php(613): Illuminate\\Routing\\Router->dispatchToRoute()
+#25 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(170): Illuminate\\Routing\\Router->dispatch()
+#26 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(130): Illuminate\\Foundation\\Http\\Kernel->Illuminate\\Foundation\\Http\\{closure}()
+#27 /var/www/html/apictc/vendor/fruitcake/laravel-cors/src/HandleCors.php(37): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#28 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Fruitcake\\Cors\\HandleCors->handle()
+#29 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php(21): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#30 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest->handle()
+#31 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php(21): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#32 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest->handle()
+#33 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/ValidatePostSize.php(27): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#34 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Illuminate\\Foundation\\Http\\Middleware\\ValidatePostSize->handle()
+#35 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/CheckForMaintenanceMode.php(63): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#36 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Illuminate\\Foundation\\Http\\Middleware\\CheckForMaintenanceMode->handle()
+#37 /var/www/html/apictc/vendor/fideloper/proxy/src/TrustProxies.php(57): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#38 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Fideloper\\Proxy\\TrustProxies->handle()
+#39 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(105): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#40 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(145): Illuminate\\Pipeline\\Pipeline->then()
+#41 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(110): Illuminate\\Foundation\\Http\\Kernel->sendRequestThroughRouter()
+#42 /var/www/html/apictc/index.php(55): Illuminate\\Foundation\\Http\\Kernel->handle()
+#43 {main}
+"} 

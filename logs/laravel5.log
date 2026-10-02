@@ -1,0 +1,358 @@
+[2021-05-31 11:48:57] local.DEBUG: pago registrado 661  
+[2021-05-31 12:06:58] local.DEBUG: fecha2021-05-31 12:06:58  
+[2021-05-31 12:06:58] local.DEBUG: max nro_ordenlibertad generada3998  
+[2021-05-31 12:06:58] local.DEBUG: id_deposito a actualizar2476  
+[2021-05-31 12:06:58] local.DEBUG: update nro_ordenlibertad3998  
+[2021-05-31 12:06:58] local.DEBUG: notifica3998  
+[2021-05-31 12:07:05] local.DEBUG: fecha2021-05-31 12:07:05  
+[2021-05-31 12:07:05] local.DEBUG: max nro_ordenlibertad generada3999  
+[2021-05-31 12:07:05] local.DEBUG: id_deposito a actualizar2453  
+[2021-05-31 12:07:05] local.DEBUG: update nro_ordenlibertad3999  
+[2021-05-31 12:07:05] local.DEBUG: notifica3999  
+[2021-05-31 12:09:43] local.DEBUG: pago registrado 662  
+[2021-05-31 12:23:09] local.DEBUG: fecha2021-05-31 12:23:09  
+[2021-05-31 12:23:09] local.DEBUG: max nro_ordenlibertad generada4000  
+[2021-05-31 12:23:09] local.DEBUG: id_deposito a actualizar2483  
+[2021-05-31 12:23:09] local.DEBUG: update nro_ordenlibertad4000  
+[2021-05-31 12:23:09] local.DEBUG: notifica4000  
+[2021-05-31 12:23:15] local.DEBUG: fecha2021-05-31 12:23:15  
+[2021-05-31 12:23:15] local.DEBUG: max nro_ordenlibertad generada4001  
+[2021-05-31 12:23:15] local.DEBUG: id_deposito a actualizar1529  
+[2021-05-31 12:23:15] local.DEBUG: update nro_ordenlibertad4001  
+[2021-05-31 12:23:15] local.DEBUG: notifica4001  
+[2021-05-31 12:23:20] local.DEBUG: fecha2021-05-31 12:23:20  
+[2021-05-31 12:23:20] local.DEBUG: max nro_ordenlibertad generada4002  
+[2021-05-31 12:23:20] local.DEBUG: id_deposito a actualizar2447  
+[2021-05-31 12:23:20] local.DEBUG: update nro_ordenlibertad4002  
+[2021-05-31 12:23:20] local.DEBUG: notifica4002  
+[2021-05-31 12:23:26] local.DEBUG: fecha2021-05-31 12:23:26  
+[2021-05-31 12:23:26] local.DEBUG: max nro_ordenlibertad generada4003  
+[2021-05-31 12:23:26] local.DEBUG: id_deposito a actualizar2455  
+[2021-05-31 12:23:26] local.DEBUG: update nro_ordenlibertad4003  
+[2021-05-31 12:23:26] local.DEBUG: notifica4003  
+[2021-05-31 12:46:25] local.ERROR: SQLSTATE[08S01]: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: Error code 0x274C (SQL: select count(*) as aggregate from [DEPOSITO_imagenes] where [int_eliminar] <> 0 and [iteminternado] = 2943) {"userId":1,"exception":"[object] (Illuminate\\Database\\QueryException(code: 08S01): SQLSTATE[08S01]: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: Error code 0x274C (SQL: select count(*) as aggregate from [DEPOSITO_imagenes] where [int_eliminar] <> 0 and [iteminternado] = 2943) at /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Connection.php:669)
+[stacktrace]
+#0 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Connection.php(629): Illuminate\\Database\\Connection->runQueryCallback()
+#1 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Connection.php(338): Illuminate\\Database\\Connection->run()
+#2 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(2149): Illuminate\\Database\\Connection->select()
+#3 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(2137): Illuminate\\Database\\Query\\Builder->runSelect()
+#4 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(2609): Illuminate\\Database\\Query\\Builder->Illuminate\\Database\\Query\\{closure}()
+#5 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(2138): Illuminate\\Database\\Query\\Builder->onceWithColumns()
+#6 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(2536): Illuminate\\Database\\Query\\Builder->get()
+#7 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(2464): Illuminate\\Database\\Query\\Builder->aggregate()
+#8 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Builder.php(1374): Illuminate\\Database\\Query\\Builder->count()
+#9 /var/www/html/apictc/app/DepositoInternamiento.php(72): Illuminate\\Database\\Eloquent\\Builder->__call()
+#10 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Concerns/HasAttributes.php(454): App\\DepositoInternamiento->getTotalImagenesAttribute()
+#11 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Concerns/HasAttributes.php(466): Illuminate\\Database\\Eloquent\\Model->mutateAttribute()
+#12 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Concerns/HasAttributes.php(111): Illuminate\\Database\\Eloquent\\Model->mutateAttributeForArray()
+#13 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Model.php(1089): Illuminate\\Database\\Eloquent\\Model->attributesToArray()
+#14 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Support/Traits/EnumeratesValues.php(718): Illuminate\\Database\\Eloquent\\Model->toArray()
+#15 [internal function]: Illuminate\\Support\\Collection->Illuminate\\Support\\Traits\\{closure}()
+#16 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Support/Collection.php(638): array_map()
+#17 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Collection.php(254): Illuminate\\Support\\Collection->map()
+#18 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Support/Traits/EnumeratesValues.php(719): Illuminate\\Database\\Eloquent\\Collection->map()
+#19 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pagination/LengthAwarePaginator.php(166): Illuminate\\Support\\Collection->toArray()
+#20 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pagination/LengthAwarePaginator.php(187): Illuminate\\Pagination\\LengthAwarePaginator->toArray()
+#21 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pagination/LengthAwarePaginator.php(198): Illuminate\\Pagination\\LengthAwarePaginator->jsonSerialize()
+#22 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Http/JsonResponse.php(65): Illuminate\\Pagination\\LengthAwarePaginator->toJson()
+#23 /var/www/html/apictc/vendor/symfony/http-foundation/JsonResponse.php(50): Illuminate\\Http\\JsonResponse->setData()
+#24 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Http/JsonResponse.php(31): Symfony\\Component\\HttpFoundation\\JsonResponse->__construct()
+#25 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/ResponseFactory.php(99): Illuminate\\Http\\JsonResponse->__construct()
+#26 /var/www/html/apictc/app/Http/Controllers/Deposito/DepositoInternamientoController.php(57): Illuminate\\Routing\\ResponseFactory->json()
+#27 [internal function]: App\\Http\\Controllers\\Deposito\\DepositoInternamientoController->index()
+#28 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Controller.php(54): call_user_func_array()
+#29 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/ControllerDispatcher.php(45): Illuminate\\Routing\\Controller->callAction()
+#30 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Route.php(219): Illuminate\\Routing\\ControllerDispatcher->dispatch()
+#31 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Route.php(176): Illuminate\\Routing\\Route->runController()
+#32 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Router.php(681): Illuminate\\Routing\\Route->run()
+#33 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(130): Illuminate\\Routing\\Router->Illuminate\\Routing\\{closure}()
+#34 /var/www/html/apictc/vendor/laravel/passport/src/Http/Middleware/CheckForAnyScope.php(28): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#35 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Laravel\\Passport\\Http\\Middleware\\CheckForAnyScope->handle()
+#36 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Middleware/SubstituteBindings.php(41): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#37 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Illuminate\\Routing\\Middleware\\SubstituteBindings->handle()
+#38 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Middleware/ThrottleRequests.php(59): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#39 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Illuminate\\Routing\\Middleware\\ThrottleRequests->handle()
+#40 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Auth/Middleware/Authenticate.php(43): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#41 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Illuminate\\Auth\\Middleware\\Authenticate->handle()
+#42 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(105): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#43 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Router.php(683): Illuminate\\Pipeline\\Pipeline->then()
+#44 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Router.php(658): Illuminate\\Routing\\Router->runRouteWithinStack()
+#45 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Router.php(624): Illuminate\\Routing\\Router->runRoute()
+#46 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Router.php(613): Illuminate\\Routing\\Router->dispatchToRoute()
+#47 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(170): Illuminate\\Routing\\Router->dispatch()
+#48 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(130): Illuminate\\Foundation\\Http\\Kernel->Illuminate\\Foundation\\Http\\{closure}()
+#49 /var/www/html/apictc/vendor/fruitcake/laravel-cors/src/HandleCors.php(37): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#50 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Fruitcake\\Cors\\HandleCors->handle()
+#51 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php(21): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#52 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest->handle()
+#53 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php(21): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#54 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest->handle()
+#55 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/ValidatePostSize.php(27): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#56 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Illuminate\\Foundation\\Http\\Middleware\\ValidatePostSize->handle()
+#57 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/CheckForMaintenanceMode.php(63): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#58 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Illuminate\\Foundation\\Http\\Middleware\\CheckForMaintenanceMode->handle()
+#59 /var/www/html/apictc/vendor/fideloper/proxy/src/TrustProxies.php(57): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#60 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Fideloper\\Proxy\\TrustProxies->handle()
+#61 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(105): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#62 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(145): Illuminate\\Pipeline\\Pipeline->then()
+#63 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(110): Illuminate\\Foundation\\Http\\Kernel->sendRequestThroughRouter()
+#64 /var/www/html/apictc/index.php(55): Illuminate\\Foundation\\Http\\Kernel->handle()
+#65 {main}
+
+[previous exception] [object] (PDOException(code: 08S01): SQLSTATE[08S01]: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: Error code 0x274C at /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Connection.php:335)
+[stacktrace]
+#0 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Connection.php(335): PDOStatement->execute()
+#1 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Connection.php(662): Illuminate\\Database\\Connection->Illuminate\\Database\\{closure}()
+#2 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Connection.php(629): Illuminate\\Database\\Connection->runQueryCallback()
+#3 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Connection.php(338): Illuminate\\Database\\Connection->run()
+#4 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(2149): Illuminate\\Database\\Connection->select()
+#5 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(2137): Illuminate\\Database\\Query\\Builder->runSelect()
+#6 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(2609): Illuminate\\Database\\Query\\Builder->Illuminate\\Database\\Query\\{closure}()
+#7 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(2138): Illuminate\\Database\\Query\\Builder->onceWithColumns()
+#8 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(2536): Illuminate\\Database\\Query\\Builder->get()
+#9 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(2464): Illuminate\\Database\\Query\\Builder->aggregate()
+#10 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Builder.php(1374): Illuminate\\Database\\Query\\Builder->count()
+#11 /var/www/html/apictc/app/DepositoInternamiento.php(72): Illuminate\\Database\\Eloquent\\Builder->__call()
+#12 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Concerns/HasAttributes.php(454): App\\DepositoInternamiento->getTotalImagenesAttribute()
+#13 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Concerns/HasAttributes.php(466): Illuminate\\Database\\Eloquent\\Model->mutateAttribute()
+#14 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Concerns/HasAttributes.php(111): Illuminate\\Database\\Eloquent\\Model->mutateAttributeForArray()
+#15 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Model.php(1089): Illuminate\\Database\\Eloquent\\Model->attributesToArray()
+#16 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Support/Traits/EnumeratesValues.php(718): Illuminate\\Database\\Eloquent\\Model->toArray()
+#17 [internal function]: Illuminate\\Support\\Collection->Illuminate\\Support\\Traits\\{closure}()
+#18 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Support/Collection.php(638): array_map()
+#19 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Collection.php(254): Illuminate\\Support\\Collection->map()
+#20 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Support/Traits/EnumeratesValues.php(719): Illuminate\\Database\\Eloquent\\Collection->map()
+#21 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pagination/LengthAwarePaginator.php(166): Illuminate\\Support\\Collection->toArray()
+#22 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pagination/LengthAwarePaginator.php(187): Illuminate\\Pagination\\LengthAwarePaginator->toArray()
+#23 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pagination/LengthAwarePaginator.php(198): Illuminate\\Pagination\\LengthAwarePaginator->jsonSerialize()
+#24 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Http/JsonResponse.php(65): Illuminate\\Pagination\\LengthAwarePaginator->toJson()
+#25 /var/www/html/apictc/vendor/symfony/http-foundation/JsonResponse.php(50): Illuminate\\Http\\JsonResponse->setData()
+#26 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Http/JsonResponse.php(31): Symfony\\Component\\HttpFoundation\\JsonResponse->__construct()
+#27 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/ResponseFactory.php(99): Illuminate\\Http\\JsonResponse->__construct()
+#28 /var/www/html/apictc/app/Http/Controllers/Deposito/DepositoInternamientoController.php(57): Illuminate\\Routing\\ResponseFactory->json()
+#29 [internal function]: App\\Http\\Controllers\\Deposito\\DepositoInternamientoController->index()
+#30 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Controller.php(54): call_user_func_array()
+#31 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/ControllerDispatcher.php(45): Illuminate\\Routing\\Controller->callAction()
+#32 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Route.php(219): Illuminate\\Routing\\ControllerDispatcher->dispatch()
+#33 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Route.php(176): Illuminate\\Routing\\Route->runController()
+#34 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Router.php(681): Illuminate\\Routing\\Route->run()
+#35 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(130): Illuminate\\Routing\\Router->Illuminate\\Routing\\{closure}()
+#36 /var/www/html/apictc/vendor/laravel/passport/src/Http/Middleware/CheckForAnyScope.php(28): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#37 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Laravel\\Passport\\Http\\Middleware\\CheckForAnyScope->handle()
+#38 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Middleware/SubstituteBindings.php(41): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#39 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Illuminate\\Routing\\Middleware\\SubstituteBindings->handle()
+#40 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Middleware/ThrottleRequests.php(59): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#41 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Illuminate\\Routing\\Middleware\\ThrottleRequests->handle()
+#42 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Auth/Middleware/Authenticate.php(43): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#43 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Illuminate\\Auth\\Middleware\\Authenticate->handle()
+#44 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(105): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#45 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Router.php(683): Illuminate\\Pipeline\\Pipeline->then()
+#46 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Router.php(658): Illuminate\\Routing\\Router->runRouteWithinStack()
+#47 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Router.php(624): Illuminate\\Routing\\Router->runRoute()
+#48 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Router.php(613): Illuminate\\Routing\\Router->dispatchToRoute()
+#49 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(170): Illuminate\\Routing\\Router->dispatch()
+#50 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(130): Illuminate\\Foundation\\Http\\Kernel->Illuminate\\Foundation\\Http\\{closure}()
+#51 /var/www/html/apictc/vendor/fruitcake/laravel-cors/src/HandleCors.php(37): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#52 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Fruitcake\\Cors\\HandleCors->handle()
+#53 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php(21): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#54 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest->handle()
+#55 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php(21): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#56 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest->handle()
+#57 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/ValidatePostSize.php(27): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#58 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Illuminate\\Foundation\\Http\\Middleware\\ValidatePostSize->handle()
+#59 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/CheckForMaintenanceMode.php(63): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#60 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Illuminate\\Foundation\\Http\\Middleware\\CheckForMaintenanceMode->handle()
+#61 /var/www/html/apictc/vendor/fideloper/proxy/src/TrustProxies.php(57): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#62 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Fideloper\\Proxy\\TrustProxies->handle()
+#63 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(105): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#64 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(145): Illuminate\\Pipeline\\Pipeline->then()
+#65 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(110): Illuminate\\Foundation\\Http\\Kernel->sendRequestThroughRouter()
+#66 /var/www/html/apictc/index.php(55): Illuminate\\Foundation\\Http\\Kernel->handle()
+#67 {main}
+"} 
+[2021-05-31 12:47:36] local.ERROR: SQLSTATE[08S01]: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: Error code 0x274C (SQL: select sum([monto]) as aggregate from [DEPOSITO_OrdenLiberacion] where [DEPOSITO_OrdenLiberacion].[id_deposito] = 2484 and [DEPOSITO_OrdenLiberacion].[id_deposito] is not null and [int_eliminar] = 1 and [monto] is not null) {"userId":1,"exception":"[object] (Illuminate\\Database\\QueryException(code: 08S01): SQLSTATE[08S01]: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: Error code 0x274C (SQL: select sum([monto]) as aggregate from [DEPOSITO_OrdenLiberacion] where [DEPOSITO_OrdenLiberacion].[id_deposito] = 2484 and [DEPOSITO_OrdenLiberacion].[id_deposito] is not null and [int_eliminar] = 1 and [monto] is not null) at /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Connection.php:669)
+[stacktrace]
+#0 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Connection.php(629): Illuminate\\Database\\Connection->runQueryCallback()
+#1 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Connection.php(338): Illuminate\\Database\\Connection->run()
+#2 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(2149): Illuminate\\Database\\Connection->select()
+#3 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(2137): Illuminate\\Database\\Query\\Builder->runSelect()
+#4 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(2609): Illuminate\\Database\\Query\\Builder->Illuminate\\Database\\Query\\{closure}()
+#5 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(2138): Illuminate\\Database\\Query\\Builder->onceWithColumns()
+#6 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(2536): Illuminate\\Database\\Query\\Builder->get()
+#7 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(2497): Illuminate\\Database\\Query\\Builder->aggregate()
+#8 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Builder.php(1374): Illuminate\\Database\\Query\\Builder->sum()
+#9 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Support/Traits/ForwardsCalls.php(23): Illuminate\\Database\\Eloquent\\Builder->__call()
+#10 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Relations/Relation.php(385): Illuminate\\Database\\Eloquent\\Relations\\Relation->forwardCallTo()
+#11 /var/www/html/apictc/app/DepositoPapeleta.php(39): Illuminate\\Database\\Eloquent\\Relations\\Relation->__call()
+#12 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Concerns/HasAttributes.php(454): App\\DepositoPapeleta->getTotalMontoSinFormatoAttribute()
+#13 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Concerns/HasAttributes.php(466): Illuminate\\Database\\Eloquent\\Model->mutateAttribute()
+#14 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Concerns/HasAttributes.php(111): Illuminate\\Database\\Eloquent\\Model->mutateAttributeForArray()
+#15 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Model.php(1089): Illuminate\\Database\\Eloquent\\Model->attributesToArray()
+#16 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Support/Traits/EnumeratesValues.php(718): Illuminate\\Database\\Eloquent\\Model->toArray()
+#17 [internal function]: Illuminate\\Support\\Collection->Illuminate\\Support\\Traits\\{closure}()
+#18 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Support/Collection.php(638): array_map()
+#19 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Collection.php(254): Illuminate\\Support\\Collection->map()
+#20 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Support/Traits/EnumeratesValues.php(719): Illuminate\\Database\\Eloquent\\Collection->map()
+#21 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pagination/LengthAwarePaginator.php(166): Illuminate\\Support\\Collection->toArray()
+#22 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pagination/LengthAwarePaginator.php(187): Illuminate\\Pagination\\LengthAwarePaginator->toArray()
+#23 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pagination/LengthAwarePaginator.php(198): Illuminate\\Pagination\\LengthAwarePaginator->jsonSerialize()
+#24 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Http/JsonResponse.php(65): Illuminate\\Pagination\\LengthAwarePaginator->toJson()
+#25 /var/www/html/apictc/vendor/symfony/http-foundation/JsonResponse.php(50): Illuminate\\Http\\JsonResponse->setData()
+#26 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Http/JsonResponse.php(31): Symfony\\Component\\HttpFoundation\\JsonResponse->__construct()
+#27 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/ResponseFactory.php(99): Illuminate\\Http\\JsonResponse->__construct()
+#28 /var/www/html/apictc/app/Http/Controllers/Deposito/DepositoPapeletaController.php(54): Illuminate\\Routing\\ResponseFactory->json()
+#29 [internal function]: App\\Http\\Controllers\\Deposito\\DepositoPapeletaController->index()
+#30 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Controller.php(54): call_user_func_array()
+#31 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/ControllerDispatcher.php(45): Illuminate\\Routing\\Controller->callAction()
+#32 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Route.php(219): Illuminate\\Routing\\ControllerDispatcher->dispatch()
+#33 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Route.php(176): Illuminate\\Routing\\Route->runController()
+#34 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Router.php(681): Illuminate\\Routing\\Route->run()
+#35 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(130): Illuminate\\Routing\\Router->Illuminate\\Routing\\{closure}()
+#36 /var/www/html/apictc/vendor/laravel/passport/src/Http/Middleware/CheckForAnyScope.php(28): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#37 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Laravel\\Passport\\Http\\Middleware\\CheckForAnyScope->handle()
+#38 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Middleware/SubstituteBindings.php(41): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#39 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Illuminate\\Routing\\Middleware\\SubstituteBindings->handle()
+#40 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Middleware/ThrottleRequests.php(59): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#41 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Illuminate\\Routing\\Middleware\\ThrottleRequests->handle()
+#42 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Auth/Middleware/Authenticate.php(43): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#43 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Illuminate\\Auth\\Middleware\\Authenticate->handle()
+#44 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(105): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#45 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Router.php(683): Illuminate\\Pipeline\\Pipeline->then()
+#46 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Router.php(658): Illuminate\\Routing\\Router->runRouteWithinStack()
+#47 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Router.php(624): Illuminate\\Routing\\Router->runRoute()
+#48 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Router.php(613): Illuminate\\Routing\\Router->dispatchToRoute()
+#49 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(170): Illuminate\\Routing\\Router->dispatch()
+#50 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(130): Illuminate\\Foundation\\Http\\Kernel->Illuminate\\Foundation\\Http\\{closure}()
+#51 /var/www/html/apictc/vendor/fruitcake/laravel-cors/src/HandleCors.php(37): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#52 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Fruitcake\\Cors\\HandleCors->handle()
+#53 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php(21): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#54 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest->handle()
+#55 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php(21): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#56 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest->handle()
+#57 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/ValidatePostSize.php(27): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#58 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Illuminate\\Foundation\\Http\\Middleware\\ValidatePostSize->handle()
+#59 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/CheckForMaintenanceMode.php(63): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#60 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Illuminate\\Foundation\\Http\\Middleware\\CheckForMaintenanceMode->handle()
+#61 /var/www/html/apictc/vendor/fideloper/proxy/src/TrustProxies.php(57): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#62 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Fideloper\\Proxy\\TrustProxies->handle()
+#63 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(105): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#64 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(145): Illuminate\\Pipeline\\Pipeline->then()
+#65 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(110): Illuminate\\Foundation\\Http\\Kernel->sendRequestThroughRouter()
+#66 /var/www/html/apictc/index.php(55): Illuminate\\Foundation\\Http\\Kernel->handle()
+#67 {main}
+
+[previous exception] [object] (PDOException(code: 08S01): SQLSTATE[08S01]: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: Error code 0x274C at /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Connection.php:335)
+[stacktrace]
+#0 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Connection.php(335): PDOStatement->execute()
+#1 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Connection.php(662): Illuminate\\Database\\Connection->Illuminate\\Database\\{closure}()
+#2 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Connection.php(629): Illuminate\\Database\\Connection->runQueryCallback()
+#3 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Connection.php(338): Illuminate\\Database\\Connection->run()
+#4 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(2149): Illuminate\\Database\\Connection->select()
+#5 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(2137): Illuminate\\Database\\Query\\Builder->runSelect()
+#6 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(2609): Illuminate\\Database\\Query\\Builder->Illuminate\\Database\\Query\\{closure}()
+#7 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(2138): Illuminate\\Database\\Query\\Builder->onceWithColumns()
+#8 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(2536): Illuminate\\Database\\Query\\Builder->get()
+#9 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(2497): Illuminate\\Database\\Query\\Builder->aggregate()
+#10 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Builder.php(1374): Illuminate\\Database\\Query\\Builder->sum()
+#11 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Support/Traits/ForwardsCalls.php(23): Illuminate\\Database\\Eloquent\\Builder->__call()
+#12 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Relations/Relation.php(385): Illuminate\\Database\\Eloquent\\Relations\\Relation->forwardCallTo()
+#13 /var/www/html/apictc/app/DepositoPapeleta.php(39): Illuminate\\Database\\Eloquent\\Relations\\Relation->__call()
+#14 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Concerns/HasAttributes.php(454): App\\DepositoPapeleta->getTotalMontoSinFormatoAttribute()
+#15 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Concerns/HasAttributes.php(466): Illuminate\\Database\\Eloquent\\Model->mutateAttribute()
+#16 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Concerns/HasAttributes.php(111): Illuminate\\Database\\Eloquent\\Model->mutateAttributeForArray()
+#17 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Model.php(1089): Illuminate\\Database\\Eloquent\\Model->attributesToArray()
+#18 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Support/Traits/EnumeratesValues.php(718): Illuminate\\Database\\Eloquent\\Model->toArray()
+#19 [internal function]: Illuminate\\Support\\Collection->Illuminate\\Support\\Traits\\{closure}()
+#20 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Support/Collection.php(638): array_map()
+#21 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Collection.php(254): Illuminate\\Support\\Collection->map()
+#22 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Support/Traits/EnumeratesValues.php(719): Illuminate\\Database\\Eloquent\\Collection->map()
+#23 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pagination/LengthAwarePaginator.php(166): Illuminate\\Support\\Collection->toArray()
+#24 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pagination/LengthAwarePaginator.php(187): Illuminate\\Pagination\\LengthAwarePaginator->toArray()
+#25 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pagination/LengthAwarePaginator.php(198): Illuminate\\Pagination\\LengthAwarePaginator->jsonSerialize()
+#26 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Http/JsonResponse.php(65): Illuminate\\Pagination\\LengthAwarePaginator->toJson()
+#27 /var/www/html/apictc/vendor/symfony/http-foundation/JsonResponse.php(50): Illuminate\\Http\\JsonResponse->setData()
+#28 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Http/JsonResponse.php(31): Symfony\\Component\\HttpFoundation\\JsonResponse->__construct()
+#29 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/ResponseFactory.php(99): Illuminate\\Http\\JsonResponse->__construct()
+#30 /var/www/html/apictc/app/Http/Controllers/Deposito/DepositoPapeletaController.php(54): Illuminate\\Routing\\ResponseFactory->json()
+#31 [internal function]: App\\Http\\Controllers\\Deposito\\DepositoPapeletaController->index()
+#32 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Controller.php(54): call_user_func_array()
+#33 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/ControllerDispatcher.php(45): Illuminate\\Routing\\Controller->callAction()
+#34 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Route.php(219): Illuminate\\Routing\\ControllerDispatcher->dispatch()
+#35 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Route.php(176): Illuminate\\Routing\\Route->runController()
+#36 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Router.php(681): Illuminate\\Routing\\Route->run()
+#37 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(130): Illuminate\\Routing\\Router->Illuminate\\Routing\\{closure}()
+#38 /var/www/html/apictc/vendor/laravel/passport/src/Http/Middleware/CheckForAnyScope.php(28): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#39 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Laravel\\Passport\\Http\\Middleware\\CheckForAnyScope->handle()
+#40 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Middleware/SubstituteBindings.php(41): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#41 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Illuminate\\Routing\\Middleware\\SubstituteBindings->handle()
+#42 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Middleware/ThrottleRequests.php(59): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#43 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Illuminate\\Routing\\Middleware\\ThrottleRequests->handle()
+#44 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Auth/Middleware/Authenticate.php(43): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#45 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Illuminate\\Auth\\Middleware\\Authenticate->handle()
+#46 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(105): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#47 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Router.php(683): Illuminate\\Pipeline\\Pipeline->then()
+#48 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Router.php(658): Illuminate\\Routing\\Router->runRouteWithinStack()
+#49 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Router.php(624): Illuminate\\Routing\\Router->runRoute()
+#50 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Routing/Router.php(613): Illuminate\\Routing\\Router->dispatchToRoute()
+#51 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(170): Illuminate\\Routing\\Router->dispatch()
+#52 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(130): Illuminate\\Foundation\\Http\\Kernel->Illuminate\\Foundation\\Http\\{closure}()
+#53 /var/www/html/apictc/vendor/fruitcake/laravel-cors/src/HandleCors.php(37): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#54 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Fruitcake\\Cors\\HandleCors->handle()
+#55 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php(21): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#56 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest->handle()
+#57 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php(21): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#58 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest->handle()
+#59 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/ValidatePostSize.php(27): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#60 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Illuminate\\Foundation\\Http\\Middleware\\ValidatePostSize->handle()
+#61 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/CheckForMaintenanceMode.php(63): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#62 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Illuminate\\Foundation\\Http\\Middleware\\CheckForMaintenanceMode->handle()
+#63 /var/www/html/apictc/vendor/fideloper/proxy/src/TrustProxies.php(57): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#64 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(171): Fideloper\\Proxy\\TrustProxies->handle()
+#65 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(105): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#66 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(145): Illuminate\\Pipeline\\Pipeline->then()
+#67 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(110): Illuminate\\Foundation\\Http\\Kernel->sendRequestThroughRouter()
+#68 /var/www/html/apictc/index.php(55): Illuminate\\Foundation\\Http\\Kernel->handle()
+#69 {main}
+"} 
+[2021-05-31 12:55:47] local.DEBUG: extorno 00073888  
+[2021-05-31 12:56:01] local.DEBUG: extorno 00074036  
+[2021-05-31 12:56:10] local.DEBUG: extorno 00074037  
+[2021-05-31 13:17:44] local.DEBUG: pago registrado 663  
+[2021-05-31 13:26:47] local.DEBUG: extorno 00074683  
+[2021-05-31 13:30:29] local.DEBUG: pago registrado 664  
+[2021-05-31 13:34:51] local.DEBUG: pago registrado 665  
+[2021-05-31 14:31:08] local.DEBUG: pago registrado 666  
+[2021-05-31 14:46:34] local.DEBUG: fecha2021-05-31 14:46:34  
+[2021-05-31 14:46:34] local.DEBUG: max nro_ordenlibertad generada4004  
+[2021-05-31 14:46:34] local.DEBUG: id_deposito a actualizar2490  
+[2021-05-31 14:46:34] local.DEBUG: update nro_ordenlibertad4004  
+[2021-05-31 14:46:34] local.DEBUG: notifica4004  
+[2021-05-31 14:46:39] local.DEBUG: fecha2021-05-31 14:46:39  
+[2021-05-31 14:46:39] local.DEBUG: max nro_ordenlibertad generada4005  
+[2021-05-31 14:46:39] local.DEBUG: id_deposito a actualizar2488  
+[2021-05-31 14:46:39] local.DEBUG: update nro_ordenlibertad4005  
+[2021-05-31 14:46:39] local.DEBUG: notifica4005  
+[2021-05-31 14:46:46] local.DEBUG: fecha2021-05-31 14:46:46  
+[2021-05-31 14:46:46] local.DEBUG: max nro_ordenlibertad generada4006  
+[2021-05-31 14:46:46] local.DEBUG: id_deposito a actualizar2484  
+[2021-05-31 14:46:46] local.DEBUG: update nro_ordenlibertad4006  
+[2021-05-31 14:46:46] local.DEBUG: notifica4006  
+[2021-05-31 14:46:53] local.DEBUG: fecha2021-05-31 14:46:53  
+[2021-05-31 14:46:53] local.DEBUG: max nro_ordenlibertad generada4007  
+[2021-05-31 14:46:53] local.DEBUG: id_deposito a actualizar2489  
+[2021-05-31 14:46:53] local.DEBUG: update nro_ordenlibertad4007  
+[2021-05-31 14:46:53] local.DEBUG: notifica4007  
+[2021-05-31 14:47:45] local.DEBUG: extorno 00074377  
+[2021-05-31 14:52:31] local.DEBUG: extorno 00074201  
+[2021-05-31 14:52:38] local.DEBUG: extorno 00074207  
+[2021-05-31 15:11:25] local.DEBUG: pago registrado 667  
+[2021-05-31 15:16:42] local.DEBUG: pago registrado 668  
+[2021-05-31 15:26:24] local.DEBUG: pago registrado 669  
+[2021-05-31 15:29:01] local.DEBUG: extorno 00074987  
+[2021-05-31 15:29:08] local.DEBUG: extorno 00074988  
+[2021-05-31 15:29:17] local.DEBUG: extorno 00074989  
+[2021-05-31 15:29:25] local.DEBUG: extorno 00074990  
+[2021-05-31 15:29:33] local.DEBUG: extorno 00074991  
+[2021-05-31 15:52:18] local.DEBUG: extorno 00075009  
+[2021-05-31 15:52:29] local.DEBUG: extorno 00075012  
+[2021-05-31 17:10:52] local.DEBUG: extorno 00074107  

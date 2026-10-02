@@ -1,0 +1,169 @@
+[2021-06-09 14:00:02] prod.DEBUG: RESOLUCION1660369  
+[2021-06-09 14:00:02] prod.ERROR: Trying to get property 'ID_FRACCIONAMIENTO' of non-object {"exception":"[object] (ErrorException(code: 0): Trying to get property 'ID_FRACCIONAMIENTO' of non-object at /var/www/html/apictc/app/Console/Commands/NotificarResolucion.php:61)
+[stacktrace]
+#0 /var/www/html/apictc/app/Console/Commands/NotificarResolucion.php(61): Illuminate\\Foundation\\Bootstrap\\HandleExceptions->handleError()
+#1 [internal function]: App\\Console\\Commands\\NotificarResolucion->handle()
+#2 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(32): call_user_func_array()
+#3 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Container/Util.php(37): Illuminate\\Container\\BoundMethod::Illuminate\\Container\\{closure}()
+#4 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(90): Illuminate\\Container\\Util::unwrapIfClosure()
+#5 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(34): Illuminate\\Container\\BoundMethod::callBoundMethod()
+#6 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Container/Container.php(590): Illuminate\\Container\\BoundMethod::call()
+#7 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Console/Command.php(134): Illuminate\\Container\\Container->call()
+#8 /var/www/html/apictc/vendor/symfony/console/Command/Command.php(255): Illuminate\\Console\\Command->execute()
+#9 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Console/Command.php(121): Symfony\\Component\\Console\\Command\\Command->run()
+#10 /var/www/html/apictc/vendor/symfony/console/Application.php(1009): Illuminate\\Console\\Command->run()
+#11 /var/www/html/apictc/vendor/symfony/console/Application.php(273): Symfony\\Component\\Console\\Application->doRunCommand()
+#12 /var/www/html/apictc/vendor/symfony/console/Application.php(149): Symfony\\Component\\Console\\Application->doRun()
+#13 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Console/Application.php(93): Symfony\\Component\\Console\\Application->run()
+#14 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(131): Illuminate\\Console\\Application->run()
+#15 /var/www/html/apictc/artisan(37): Illuminate\\Foundation\\Console\\Kernel->handle()
+#16 {main}
+"} 
+[2021-06-09 14:01:02] prod.DEBUG: RESOLUCION1660369  
+[2021-06-09 14:01:02] prod.ERROR: Trying to get property 'ID_FRACCIONAMIENTO' of non-object {"exception":"[object] (ErrorException(code: 0): Trying to get property 'ID_FRACCIONAMIENTO' of non-object at /var/www/html/apictc/app/Console/Commands/NotificarResolucion.php:61)
+[stacktrace]
+#0 /var/www/html/apictc/app/Console/Commands/NotificarResolucion.php(61): Illuminate\\Foundation\\Bootstrap\\HandleExceptions->handleError()
+#1 [internal function]: App\\Console\\Commands\\NotificarResolucion->handle()
+#2 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(32): call_user_func_array()
+#3 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Container/Util.php(37): Illuminate\\Container\\BoundMethod::Illuminate\\Container\\{closure}()
+#4 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(90): Illuminate\\Container\\Util::unwrapIfClosure()
+#5 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(34): Illuminate\\Container\\BoundMethod::callBoundMethod()
+#6 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Container/Container.php(590): Illuminate\\Container\\BoundMethod::call()
+#7 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Console/Command.php(134): Illuminate\\Container\\Container->call()
+#8 /var/www/html/apictc/vendor/symfony/console/Command/Command.php(255): Illuminate\\Console\\Command->execute()
+#9 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Console/Command.php(121): Symfony\\Component\\Console\\Command\\Command->run()
+#10 /var/www/html/apictc/vendor/symfony/console/Application.php(1009): Illuminate\\Console\\Command->run()
+#11 /var/www/html/apictc/vendor/symfony/console/Application.php(273): Symfony\\Component\\Console\\Application->doRunCommand()
+#12 /var/www/html/apictc/vendor/symfony/console/Application.php(149): Symfony\\Component\\Console\\Application->doRun()
+#13 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Console/Application.php(93): Symfony\\Component\\Console\\Application->run()
+#14 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(131): Illuminate\\Console\\Application->run()
+#15 /var/www/html/apictc/artisan(37): Illuminate\\Foundation\\Console\\Kernel->handle()
+#16 {main}
+"} 
+[2021-06-09 14:02:01] prod.DEBUG: RESOLUCION1660369  
+[2021-06-09 14:02:01] prod.ERROR: Trying to get property 'ID_FRACCIONAMIENTO' of non-object {"exception":"[object] (ErrorException(code: 0): Trying to get property 'ID_FRACCIONAMIENTO' of non-object at /var/www/html/apictc/app/Console/Commands/NotificarResolucion.php:61)
+[stacktrace]
+#0 /var/www/html/apictc/app/Console/Commands/NotificarResolucion.php(61): Illuminate\\Foundation\\Bootstrap\\HandleExceptions->handleError()
+#1 [internal function]: App\\Console\\Commands\\NotificarResolucion->handle()
+#2 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(32): call_user_func_array()
+#3 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Container/Util.php(37): Illuminate\\Container\\BoundMethod::Illuminate\\Container\\{closure}()
+#4 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(90): Illuminate\\Container\\Util::unwrapIfClosure()
+#5 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(34): Illuminate\\Container\\BoundMethod::callBoundMethod()
+#6 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Container/Container.php(590): Illuminate\\Container\\BoundMethod::call()
+#7 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Console/Command.php(134): Illuminate\\Container\\Container->call()
+#8 /var/www/html/apictc/vendor/symfony/console/Command/Command.php(255): Illuminate\\Console\\Command->execute()
+#9 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Console/Command.php(121): Symfony\\Component\\Console\\Command\\Command->run()
+#10 /var/www/html/apictc/vendor/symfony/console/Application.php(1009): Illuminate\\Console\\Command->run()
+#11 /var/www/html/apictc/vendor/symfony/console/Application.php(273): Symfony\\Component\\Console\\Application->doRunCommand()
+#12 /var/www/html/apictc/vendor/symfony/console/Application.php(149): Symfony\\Component\\Console\\Application->doRun()
+#13 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Console/Application.php(93): Symfony\\Component\\Console\\Application->run()
+#14 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(131): Illuminate\\Console\\Application->run()
+#15 /var/www/html/apictc/artisan(37): Illuminate\\Foundation\\Console\\Kernel->handle()
+#16 {main}
+"} 
+[2021-06-09 14:03:02] prod.DEBUG: RESOLUCION1660369  
+[2021-06-09 14:03:02] prod.ERROR: Trying to get property 'ID_FRACCIONAMIENTO' of non-object {"exception":"[object] (ErrorException(code: 0): Trying to get property 'ID_FRACCIONAMIENTO' of non-object at /var/www/html/apictc/app/Console/Commands/NotificarResolucion.php:61)
+[stacktrace]
+#0 /var/www/html/apictc/app/Console/Commands/NotificarResolucion.php(61): Illuminate\\Foundation\\Bootstrap\\HandleExceptions->handleError()
+#1 [internal function]: App\\Console\\Commands\\NotificarResolucion->handle()
+#2 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(32): call_user_func_array()
+#3 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Container/Util.php(37): Illuminate\\Container\\BoundMethod::Illuminate\\Container\\{closure}()
+#4 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(90): Illuminate\\Container\\Util::unwrapIfClosure()
+#5 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(34): Illuminate\\Container\\BoundMethod::callBoundMethod()
+#6 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Container/Container.php(590): Illuminate\\Container\\BoundMethod::call()
+#7 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Console/Command.php(134): Illuminate\\Container\\Container->call()
+#8 /var/www/html/apictc/vendor/symfony/console/Command/Command.php(255): Illuminate\\Console\\Command->execute()
+#9 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Console/Command.php(121): Symfony\\Component\\Console\\Command\\Command->run()
+#10 /var/www/html/apictc/vendor/symfony/console/Application.php(1009): Illuminate\\Console\\Command->run()
+#11 /var/www/html/apictc/vendor/symfony/console/Application.php(273): Symfony\\Component\\Console\\Application->doRunCommand()
+#12 /var/www/html/apictc/vendor/symfony/console/Application.php(149): Symfony\\Component\\Console\\Application->doRun()
+#13 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Console/Application.php(93): Symfony\\Component\\Console\\Application->run()
+#14 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(131): Illuminate\\Console\\Application->run()
+#15 /var/www/html/apictc/artisan(37): Illuminate\\Foundation\\Console\\Kernel->handle()
+#16 {main}
+"} 
+[2021-06-09 14:04:02] prod.DEBUG: RESOLUCION1660369  
+[2021-06-09 14:04:02] prod.ERROR: Trying to get property 'ID_FRACCIONAMIENTO' of non-object {"exception":"[object] (ErrorException(code: 0): Trying to get property 'ID_FRACCIONAMIENTO' of non-object at /var/www/html/apictc/app/Console/Commands/NotificarResolucion.php:61)
+[stacktrace]
+#0 /var/www/html/apictc/app/Console/Commands/NotificarResolucion.php(61): Illuminate\\Foundation\\Bootstrap\\HandleExceptions->handleError()
+#1 [internal function]: App\\Console\\Commands\\NotificarResolucion->handle()
+#2 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(32): call_user_func_array()
+#3 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Container/Util.php(37): Illuminate\\Container\\BoundMethod::Illuminate\\Container\\{closure}()
+#4 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(90): Illuminate\\Container\\Util::unwrapIfClosure()
+#5 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(34): Illuminate\\Container\\BoundMethod::callBoundMethod()
+#6 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Container/Container.php(590): Illuminate\\Container\\BoundMethod::call()
+#7 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Console/Command.php(134): Illuminate\\Container\\Container->call()
+#8 /var/www/html/apictc/vendor/symfony/console/Command/Command.php(255): Illuminate\\Console\\Command->execute()
+#9 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Console/Command.php(121): Symfony\\Component\\Console\\Command\\Command->run()
+#10 /var/www/html/apictc/vendor/symfony/console/Application.php(1009): Illuminate\\Console\\Command->run()
+#11 /var/www/html/apictc/vendor/symfony/console/Application.php(273): Symfony\\Component\\Console\\Application->doRunCommand()
+#12 /var/www/html/apictc/vendor/symfony/console/Application.php(149): Symfony\\Component\\Console\\Application->doRun()
+#13 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Console/Application.php(93): Symfony\\Component\\Console\\Application->run()
+#14 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(131): Illuminate\\Console\\Application->run()
+#15 /var/www/html/apictc/artisan(37): Illuminate\\Foundation\\Console\\Kernel->handle()
+#16 {main}
+"} 
+[2021-06-09 14:05:02] prod.DEBUG: RESOLUCION1660369  
+[2021-06-09 14:05:02] prod.ERROR: Trying to get property 'ID_FRACCIONAMIENTO' of non-object {"exception":"[object] (ErrorException(code: 0): Trying to get property 'ID_FRACCIONAMIENTO' of non-object at /var/www/html/apictc/app/Console/Commands/NotificarResolucion.php:61)
+[stacktrace]
+#0 /var/www/html/apictc/app/Console/Commands/NotificarResolucion.php(61): Illuminate\\Foundation\\Bootstrap\\HandleExceptions->handleError()
+#1 [internal function]: App\\Console\\Commands\\NotificarResolucion->handle()
+#2 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(32): call_user_func_array()
+#3 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Container/Util.php(37): Illuminate\\Container\\BoundMethod::Illuminate\\Container\\{closure}()
+#4 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(90): Illuminate\\Container\\Util::unwrapIfClosure()
+#5 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(34): Illuminate\\Container\\BoundMethod::callBoundMethod()
+#6 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Container/Container.php(590): Illuminate\\Container\\BoundMethod::call()
+#7 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Console/Command.php(134): Illuminate\\Container\\Container->call()
+#8 /var/www/html/apictc/vendor/symfony/console/Command/Command.php(255): Illuminate\\Console\\Command->execute()
+#9 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Console/Command.php(121): Symfony\\Component\\Console\\Command\\Command->run()
+#10 /var/www/html/apictc/vendor/symfony/console/Application.php(1009): Illuminate\\Console\\Command->run()
+#11 /var/www/html/apictc/vendor/symfony/console/Application.php(273): Symfony\\Component\\Console\\Application->doRunCommand()
+#12 /var/www/html/apictc/vendor/symfony/console/Application.php(149): Symfony\\Component\\Console\\Application->doRun()
+#13 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Console/Application.php(93): Symfony\\Component\\Console\\Application->run()
+#14 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(131): Illuminate\\Console\\Application->run()
+#15 /var/www/html/apictc/artisan(37): Illuminate\\Foundation\\Console\\Kernel->handle()
+#16 {main}
+"} 
+[2021-06-09 14:06:02] prod.DEBUG: RESOLUCION1660369  
+[2021-06-09 14:06:02] prod.ERROR: Trying to get property 'ID_FRACCIONAMIENTO' of non-object {"exception":"[object] (ErrorException(code: 0): Trying to get property 'ID_FRACCIONAMIENTO' of non-object at /var/www/html/apictc/app/Console/Commands/NotificarResolucion.php:61)
+[stacktrace]
+#0 /var/www/html/apictc/app/Console/Commands/NotificarResolucion.php(61): Illuminate\\Foundation\\Bootstrap\\HandleExceptions->handleError()
+#1 [internal function]: App\\Console\\Commands\\NotificarResolucion->handle()
+#2 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(32): call_user_func_array()
+#3 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Container/Util.php(37): Illuminate\\Container\\BoundMethod::Illuminate\\Container\\{closure}()
+#4 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(90): Illuminate\\Container\\Util::unwrapIfClosure()
+#5 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(34): Illuminate\\Container\\BoundMethod::callBoundMethod()
+#6 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Container/Container.php(590): Illuminate\\Container\\BoundMethod::call()
+#7 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Console/Command.php(134): Illuminate\\Container\\Container->call()
+#8 /var/www/html/apictc/vendor/symfony/console/Command/Command.php(255): Illuminate\\Console\\Command->execute()
+#9 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Console/Command.php(121): Symfony\\Component\\Console\\Command\\Command->run()
+#10 /var/www/html/apictc/vendor/symfony/console/Application.php(1009): Illuminate\\Console\\Command->run()
+#11 /var/www/html/apictc/vendor/symfony/console/Application.php(273): Symfony\\Component\\Console\\Application->doRunCommand()
+#12 /var/www/html/apictc/vendor/symfony/console/Application.php(149): Symfony\\Component\\Console\\Application->doRun()
+#13 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Console/Application.php(93): Symfony\\Component\\Console\\Application->run()
+#14 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(131): Illuminate\\Console\\Application->run()
+#15 /var/www/html/apictc/artisan(37): Illuminate\\Foundation\\Console\\Kernel->handle()
+#16 {main}
+"} 
+[2021-06-09 14:07:02] prod.DEBUG: RESOLUCION181598-2021  
+[2021-06-09 14:07:09] prod.DEBUG: RESOLUCION0089843-2017  
+[2021-06-09 14:07:09] prod.ERROR: Trying to get property 'ID_FRACCIONAMIENTO' of non-object {"exception":"[object] (ErrorException(code: 0): Trying to get property 'ID_FRACCIONAMIENTO' of non-object at /var/www/html/apictc/app/Console/Commands/NotificarResolucion.php:62)
+[stacktrace]
+#0 /var/www/html/apictc/app/Console/Commands/NotificarResolucion.php(62): Illuminate\\Foundation\\Bootstrap\\HandleExceptions->handleError()
+#1 [internal function]: App\\Console\\Commands\\NotificarResolucion->handle()
+#2 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(32): call_user_func_array()
+#3 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Container/Util.php(37): Illuminate\\Container\\BoundMethod::Illuminate\\Container\\{closure}()
+#4 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(90): Illuminate\\Container\\Util::unwrapIfClosure()
+#5 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(34): Illuminate\\Container\\BoundMethod::callBoundMethod()
+#6 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Container/Container.php(590): Illuminate\\Container\\BoundMethod::call()
+#7 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Console/Command.php(134): Illuminate\\Container\\Container->call()
+#8 /var/www/html/apictc/vendor/symfony/console/Command/Command.php(255): Illuminate\\Console\\Command->execute()
+#9 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Console/Command.php(121): Symfony\\Component\\Console\\Command\\Command->run()
+#10 /var/www/html/apictc/vendor/symfony/console/Application.php(1009): Illuminate\\Console\\Command->run()
+#11 /var/www/html/apictc/vendor/symfony/console/Application.php(273): Symfony\\Component\\Console\\Application->doRunCommand()
+#12 /var/www/html/apictc/vendor/symfony/console/Application.php(149): Symfony\\Component\\Console\\Application->doRun()
+#13 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Console/Application.php(93): Symfony\\Component\\Console\\Application->run()
+#14 /var/www/html/apictc/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(131): Illuminate\\Console\\Application->run()
+#15 /var/www/html/apictc/artisan(37): Illuminate\\Foundation\\Console\\Kernel->handle()
+#16 {main}
+"} 

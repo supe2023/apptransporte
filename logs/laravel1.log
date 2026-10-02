@@ -1,0 +1,121 @@
+[2021-04-28 12:34:28] local.DEBUG: pago registrado 440  
+[2021-04-28 12:44:11] local.DEBUG: pago registrado 441  
+[2021-04-28 12:47:17] local.DEBUG: pago registrado 442  
+[2021-04-28 12:54:04] local.DEBUG: pago registrado 443  
+[2021-04-28 13:00:36] local.DEBUG: pago registrado 444  
+[2021-04-28 13:04:11] local.DEBUG: pago registrado 445  
+[2021-04-28 13:06:38] local.DEBUG: pago registrado 446  
+[2021-04-28 13:14:37] local.DEBUG: pago registrado 447  
+[2021-04-28 14:28:25] local.DEBUG: extorno 00057395  
+[2021-04-28 15:01:38] local.DEBUG: pago registrado 448  
+[2021-04-28 15:14:51] local.DEBUG: extorno 00057466  
+[2021-04-28 15:33:34] local.DEBUG: extorno 00057505  
+[2021-04-28 15:33:41] local.DEBUG: extorno 00057508  
+[2021-04-28 16:06:48] local.DEBUG: extorno 00057219  
+[2021-04-28 16:18:57] local.DEBUG: extorno 00057252  
+[2021-04-28 16:21:28] local.DEBUG: extorno 00057002  
+[2021-04-29 10:09:12] local.DEBUG: pago registrado 449  
+[2021-04-29 12:21:30] local.DEBUG: extorno 00058023  
+[2021-04-29 12:21:40] local.DEBUG: extorno 00058024  
+[2021-04-29 12:21:49] local.DEBUG: extorno 00058026  
+[2021-04-29 13:02:57] local.DEBUG: extorno 00057695  
+[2021-04-29 13:03:08] local.DEBUG: extorno 00057958  
+[2021-04-29 13:34:44] local.DEBUG: pago registrado 440  
+[2021-04-29 13:45:19] local.DEBUG: pago registrado 441  
+[2021-04-29 14:53:33] local.DEBUG: pago registrado 442  
+[2021-04-29 15:25:26] local.DEBUG: pago registrado 443  
+[2021-04-29 15:27:53] local.DEBUG: extorno 00058228  
+[2021-04-30 08:49:58] local.DEBUG: pago registrado 444  
+[2021-04-30 10:52:48] local.DEBUG: pago registrado 445  
+[2021-04-30 11:22:41] local.DEBUG: extorno 00058599  
+[2021-04-30 11:31:50] local.DEBUG: pago registrado 446  
+[2021-04-30 11:47:14] local.DEBUG: extorno 00058588  
+[2021-04-30 11:47:28] local.DEBUG: extorno 00058587  
+[2021-04-30 13:45:35] local.DEBUG: pago registrado 447  
+[2021-04-30 14:58:51] local.DEBUG: pago registrado 448  
+[2021-04-30 15:12:18] local.DEBUG: extorno 00058476  
+[2021-04-30 15:15:46] local.DEBUG: pago registrado 449  
+[2021-04-30 15:26:35] local.DEBUG: pago registrado 450  
+[2021-04-30 16:17:39] local.DEBUG: extorno 00058985  
+[2021-04-30 16:23:47] local.DEBUG: extorno 00059006  
+[2021-04-30 16:26:45] local.DEBUG: extorno 00059007  
+[2021-05-03 12:37:20] local.DEBUG: extorno 00059313  
+[2021-05-03 12:37:27] local.DEBUG: extorno 00059371  
+[2021-05-03 13:28:24] local.DEBUG: pago registrado 451  
+[2021-05-03 13:59:30] local.DEBUG: pago registrado 452  
+[2021-05-03 14:54:56] local.DEBUG: pago registrado 453  
+[2021-05-03 16:01:12] local.DEBUG: pago registrado 454  
+[2021-05-03 16:03:47] local.DEBUG: extorno 00059627  
+[2021-05-03 16:07:50] local.DEBUG: extorno 00059112  
+[2021-05-04 09:27:53] local.DEBUG: pago registrado 455  
+[2021-05-04 09:44:57] local.DEBUG: pago registrado 456  
+[2021-05-04 11:01:36] local.DEBUG: pago registrado 457  
+[2021-05-04 11:31:49] local.DEBUG: pago registrado 458  
+[2021-05-04 11:38:46] local.DEBUG: pago registrado 459  
+[2021-05-04 12:21:13] local.DEBUG: pago registrado 460  
+[2021-05-04 13:59:03] local.DEBUG: pago registrado 461  
+[2021-05-04 14:16:43] local.DEBUG: pago registrado 462  
+[2021-05-04 14:26:16] local.DEBUG: pago registrado 463  
+[2021-05-04 14:49:09] local.DEBUG: pago registrado 464  
+[2021-05-04 14:52:18] local.DEBUG: pago registrado 465  
+[2021-05-04 14:55:09] local.DEBUG: pago registrado 466  
+[2021-05-04 15:34:36] local.DEBUG: pago registrado 467  
+[2021-05-05 11:21:30] local.DEBUG: pago registrado 468  
+[2021-05-05 12:26:16] local.DEBUG: pago registrado 469  
+[2021-05-05 12:27:49] local.DEBUG: pago registrado 470  
+[2021-05-05 13:35:10] local.DEBUG: pago registrado 471  
+[2021-05-05 13:47:46] local.DEBUG: pago registrado 472  
+[2021-05-05 13:58:48] local.DEBUG: pago registrado 473  
+[2021-05-05 14:13:56] local.DEBUG: extorno 00060828  
+[2021-05-05 14:55:55] local.DEBUG: pago registrado 474  
+[2021-05-05 15:35:16] local.DEBUG: pago registrado 475  
+[2021-05-05 15:52:48] local.DEBUG: extorno 00060865  
+[2021-05-05 15:53:04] local.DEBUG: extorno 00060708  
+[2021-05-06 09:08:06] local.DEBUG: pago registrado 476  
+[2021-05-06 10:48:33] local.DEBUG: pago registrado 477  
+[2021-05-06 12:04:18] local.DEBUG: pago registrado 478  
+[2021-05-06 12:42:45] local.DEBUG: pago registrado 479  
+[2021-05-06 12:46:32] local.DEBUG: pago registrado 480  
+[2021-05-06 12:53:19] local.DEBUG: pago registrado 481  
+[2021-05-06 13:50:39] local.DEBUG: pago registrado 482  
+[2021-05-06 14:01:02] local.DEBUG: pago registrado 483  
+[2021-05-06 14:04:30] local.DEBUG: pago registrado 484  
+[2021-05-06 14:11:18] local.DEBUG: pago registrado 485  
+[2021-05-06 14:34:33] local.DEBUG: pago registrado 486  
+[2021-05-06 15:15:57] local.DEBUG: pago registrado 487  
+[2021-05-07 09:09:15] local.DEBUG: fecha2021-05-07 09:09:15  
+[2021-05-07 09:09:15] local.DEBUG: max nro_ordenlibertad generada3797  
+[2021-05-07 09:09:15] local.DEBUG: id_deposito a actualizar2228  
+[2021-05-07 09:09:15] local.DEBUG: update nro_ordenlibertad3797  
+[2021-05-07 09:09:15] local.DEBUG: notifica3797  
+[2021-05-07 09:21:44] local.DEBUG: pago registrado 488  
+[2021-05-07 09:30:03] local.DEBUG: extorno 00061559  
+[2021-05-07 09:49:30] local.DEBUG: extorno 00061629  
+[2021-05-07 09:50:05] local.DEBUG: extorno 00061545  
+[2021-05-07 10:15:42] local.DEBUG: pago registrado 489  
+[2021-05-07 10:18:18] local.DEBUG: fecha2021-05-07 10:18:18  
+[2021-05-07 10:18:18] local.DEBUG: max nro_ordenlibertad generada3798  
+[2021-05-07 10:18:18] local.DEBUG: id_deposito a actualizar2220  
+[2021-05-07 10:18:18] local.DEBUG: update nro_ordenlibertad3798  
+[2021-05-07 10:18:18] local.DEBUG: notifica3798  
+[2021-05-07 10:18:24] local.DEBUG: fecha2021-05-07 10:18:24  
+[2021-05-07 10:18:24] local.DEBUG: max nro_ordenlibertad generada3799  
+[2021-05-07 10:18:24] local.DEBUG: id_deposito a actualizar2197  
+[2021-05-07 10:18:24] local.DEBUG: update nro_ordenlibertad3799  
+[2021-05-07 10:18:24] local.DEBUG: notifica3799  
+[2021-05-07 10:34:31] local.DEBUG: pago registrado 490  
+[2021-05-07 10:42:52] local.DEBUG: fecha2021-05-07 10:42:52  
+[2021-05-07 10:42:52] local.DEBUG: max nro_ordenlibertad generada3800  
+[2021-05-07 10:42:52] local.DEBUG: id_deposito a actualizar2223  
+[2021-05-07 10:42:52] local.DEBUG: update nro_ordenlibertad3800  
+[2021-05-07 10:42:52] local.DEBUG: notifica3800  
+[2021-05-07 11:02:06] local.DEBUG: pago registrado 491  
+[2021-05-07 11:35:51] local.DEBUG: extorno 00061810  
+[2021-05-07 11:36:34] local.DEBUG: fecha2021-05-07 11:36:34  
+[2021-05-07 11:36:34] local.DEBUG: max nro_ordenlibertad generada3801  
+[2021-05-07 11:36:34] local.DEBUG: id_deposito a actualizar2181  
+[2021-05-07 11:36:34] local.DEBUG: update nro_ordenlibertad3801  
+[2021-05-07 11:36:34] local.DEBUG: notifica3801  
+[2021-05-07 13:12:14] local.DEBUG: extorno 00061915  
+[2021-05-07 13:41:06] local.DEBUG: pago registrado 492  
+[2021-05-07 14:15:22] local.DEBUG: pago registrado 493  

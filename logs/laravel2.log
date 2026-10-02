@@ -1,0 +1,512 @@
+[2021-05-12 14:00:32] local.DEBUG: pago registrado 526  
+[2021-05-12 14:11:42] local.DEBUG: pago registrado 527  
+[2021-05-12 14:11:52] local.DEBUG: extorno 00064099  
+[2021-05-12 14:53:02] local.DEBUG: extorno 00064120  
+[2021-05-12 15:13:53] local.DEBUG: pago registrado 528  
+[2021-05-12 16:00:26] local.DEBUG: extorno 00063967  
+[2021-05-13 08:57:50] local.DEBUG: pago registrado 529  
+[2021-05-13 11:37:33] local.DEBUG: fecha 2021-05-13 11:37:33  
+[2021-05-13 11:37:33] local.DEBUG: max nro_ordenlibertad generada 3833  
+[2021-05-13 11:37:33] local.DEBUG: id_deposito a actualizar 2292  
+[2021-05-13 11:37:33] local.DEBUG: update nro_ordenlibertad 3833  
+[2021-05-13 11:37:33] local.DEBUG: notifica 3833  
+[2021-05-13 11:37:41] local.DEBUG: fecha 2021-05-13 11:37:41  
+[2021-05-13 11:37:41] local.DEBUG: max nro_ordenlibertad generada 3834  
+[2021-05-13 11:37:41] local.DEBUG: id_deposito a actualizar 2291  
+[2021-05-13 11:37:41] local.DEBUG: update nro_ordenlibertad 3834  
+[2021-05-13 11:37:41] local.DEBUG: notifica 3834  
+[2021-05-13 11:37:48] local.DEBUG: fecha 2021-05-13 11:37:48  
+[2021-05-13 11:37:48] local.DEBUG: max nro_ordenlibertad generada 3835  
+[2021-05-13 11:37:48] local.DEBUG: id_deposito a actualizar 2269  
+[2021-05-13 11:37:48] local.DEBUG: update nro_ordenlibertad 3835  
+[2021-05-13 11:37:48] local.DEBUG: notifica 3835  
+[2021-05-13 11:37:53] local.DEBUG: fecha 2021-05-13 11:37:53  
+[2021-05-13 11:37:53] local.DEBUG: max nro_ordenlibertad generada 3836  
+[2021-05-13 11:37:53] local.DEBUG: id_deposito a actualizar 2281  
+[2021-05-13 11:37:53] local.DEBUG: update nro_ordenlibertad 3836  
+[2021-05-13 11:37:53] local.DEBUG: notifica 3836  
+[2021-05-13 11:37:58] local.DEBUG: fecha 2021-05-13 11:37:58  
+[2021-05-13 11:37:58] local.DEBUG: max nro_ordenlibertad generada 3837  
+[2021-05-13 11:37:58] local.DEBUG: id_deposito a actualizar 2285  
+[2021-05-13 11:37:58] local.DEBUG: update nro_ordenlibertad 3837  
+[2021-05-13 11:37:58] local.DEBUG: notifica 3837  
+[2021-05-13 11:39:42] local.DEBUG: fecha 2021-05-13 11:39:42  
+[2021-05-13 11:39:42] local.DEBUG: max nro_ordenlibertad generada 3838  
+[2021-05-13 11:39:42] local.DEBUG: id_deposito a actualizar 2290  
+[2021-05-13 11:39:42] local.DEBUG: update nro_ordenlibertad 3838  
+[2021-05-13 11:39:42] local.DEBUG: notifica 3838  
+[2021-05-13 11:39:48] local.DEBUG: fecha 2021-05-13 11:39:48  
+[2021-05-13 11:39:48] local.DEBUG: max nro_ordenlibertad generada 3839  
+[2021-05-13 11:39:48] local.DEBUG: id_deposito a actualizar 2288  
+[2021-05-13 11:39:48] local.DEBUG: update nro_ordenlibertad 3839  
+[2021-05-13 11:39:48] local.DEBUG: notifica 3839  
+[2021-05-13 11:45:33] local.DEBUG: extorno 00064307  
+[2021-05-13 11:47:15] local.DEBUG: extorno 00064470  
+[2021-05-13 11:47:40] local.DEBUG: extorno 00064436  
+[2021-05-13 11:51:56] local.DEBUG: extorno 00064233  
+[2021-05-13 12:08:24] local.DEBUG: extorno 00064437  
+[2021-05-13 14:04:00] local.DEBUG: extorno 00064662  
+[2021-05-13 14:05:05] local.DEBUG: extorno 00064661  
+[2021-05-13 14:16:36] local.DEBUG: pago registrado 530  
+[2021-05-13 14:34:34] local.DEBUG: fecha 2021-05-13 14:34:34  
+[2021-05-13 14:34:34] local.DEBUG: max nro_ordenlibertad generada 3840  
+[2021-05-13 14:34:34] local.DEBUG: id_deposito a actualizar 2302  
+[2021-05-13 14:34:34] local.DEBUG: update nro_ordenlibertad 3840  
+[2021-05-13 14:34:34] local.DEBUG: notifica 3840  
+[2021-05-13 14:42:17] local.DEBUG: pago registrado 531  
+[2021-05-13 15:24:10] local.DEBUG: fecha 2021-05-13 15:24:10  
+[2021-05-13 15:24:10] local.DEBUG: max nro_ordenlibertad generada 3841  
+[2021-05-13 15:24:10] local.DEBUG: id_deposito a actualizar 2299  
+[2021-05-13 15:24:10] local.DEBUG: update nro_ordenlibertad 3841  
+[2021-05-13 15:24:10] local.DEBUG: notifica 3841  
+[2021-05-13 15:28:57] local.DEBUG: pago registrado 532  
+[2021-05-13 15:30:37] local.DEBUG: pago registrado 533  
+[2021-05-13 15:35:22] local.DEBUG: fecha 2021-05-13 15:35:22  
+[2021-05-13 15:35:22] local.DEBUG: max nro_ordenlibertad generada 3842  
+[2021-05-13 15:35:22] local.DEBUG: id_deposito a actualizar 2305  
+[2021-05-13 15:35:22] local.DEBUG: update nro_ordenlibertad 3842  
+[2021-05-13 15:35:22] local.DEBUG: notifica 3842  
+[2021-05-13 15:35:33] local.DEBUG: fecha 2021-05-13 15:35:33  
+[2021-05-13 15:35:33] local.DEBUG: max nro_ordenlibertad generada 3843  
+[2021-05-13 15:35:33] local.DEBUG: id_deposito a actualizar 2304  
+[2021-05-13 15:35:33] local.DEBUG: update nro_ordenlibertad 3843  
+[2021-05-13 15:35:33] local.DEBUG: notifica 3843  
+[2021-05-14 08:46:32] local.DEBUG: fecha 2021-05-14 08:46:32  
+[2021-05-14 08:46:32] local.DEBUG: max nro_ordenlibertad generada 3844  
+[2021-05-14 08:46:32] local.DEBUG: id_deposito a actualizar 2309  
+[2021-05-14 08:46:32] local.DEBUG: update nro_ordenlibertad 3844  
+[2021-05-14 08:46:32] local.DEBUG: notifica 3844  
+[2021-05-14 09:01:02] local.DEBUG: pago registrado 534  
+[2021-05-14 09:08:08] local.DEBUG: pago registrado 535  
+[2021-05-14 09:10:12] local.DEBUG: pago registrado 536  
+[2021-05-14 09:49:11] local.DEBUG: fecha 2021-05-14 09:49:11  
+[2021-05-14 09:49:11] local.DEBUG: max nro_ordenlibertad generada 3845  
+[2021-05-14 09:49:11] local.DEBUG: id_deposito a actualizar 2301  
+[2021-05-14 09:49:11] local.DEBUG: update nro_ordenlibertad 3845  
+[2021-05-14 09:49:11] local.DEBUG: notifica 3845  
+[2021-05-14 09:49:18] local.DEBUG: fecha 2021-05-14 09:49:18  
+[2021-05-14 09:49:18] local.DEBUG: max nro_ordenlibertad generada 3846  
+[2021-05-14 09:49:18] local.DEBUG: id_deposito a actualizar 2286  
+[2021-05-14 09:49:18] local.DEBUG: update nro_ordenlibertad 3846  
+[2021-05-14 09:49:18] local.DEBUG: notifica 3846  
+[2021-05-14 10:16:16] local.DEBUG: fecha 2021-05-14 10:16:16  
+[2021-05-14 10:16:16] local.DEBUG: max nro_ordenlibertad generada 3847  
+[2021-05-14 10:16:16] local.DEBUG: id_deposito a actualizar 2277  
+[2021-05-14 10:16:16] local.DEBUG: update nro_ordenlibertad 3847  
+[2021-05-14 10:16:16] local.DEBUG: notifica 3847  
+[2021-05-14 10:16:39] local.DEBUG: fecha 2021-05-14 10:16:39  
+[2021-05-14 10:16:39] local.DEBUG: max nro_ordenlibertad generada 3848  
+[2021-05-14 10:16:39] local.DEBUG: id_deposito a actualizar 2244  
+[2021-05-14 10:16:39] local.DEBUG: update nro_ordenlibertad 3848  
+[2021-05-14 10:16:39] local.DEBUG: notifica 3848  
+[2021-05-14 10:16:47] local.DEBUG: fecha 2021-05-14 10:16:47  
+[2021-05-14 10:16:47] local.DEBUG: max nro_ordenlibertad generada 3849  
+[2021-05-14 10:16:47] local.DEBUG: id_deposito a actualizar 2242  
+[2021-05-14 10:16:47] local.DEBUG: update nro_ordenlibertad 3849  
+[2021-05-14 10:16:47] local.DEBUG: notifica 3849  
+[2021-05-14 10:16:54] local.DEBUG: fecha 2021-05-14 10:16:54  
+[2021-05-14 10:16:54] local.DEBUG: max nro_ordenlibertad generada 3850  
+[2021-05-14 10:16:54] local.DEBUG: id_deposito a actualizar 2236  
+[2021-05-14 10:16:54] local.DEBUG: update nro_ordenlibertad 3850  
+[2021-05-14 10:16:54] local.DEBUG: notifica 3850  
+[2021-05-14 10:17:29] local.DEBUG: fecha 2021-05-14 10:17:29  
+[2021-05-14 10:17:29] local.DEBUG: max nro_ordenlibertad generada 3851  
+[2021-05-14 10:17:29] local.DEBUG: id_deposito a actualizar 2216  
+[2021-05-14 10:17:29] local.DEBUG: update nro_ordenlibertad 3851  
+[2021-05-14 10:17:29] local.DEBUG: notifica 3851  
+[2021-05-14 10:17:36] local.DEBUG: fecha 2021-05-14 10:17:36  
+[2021-05-14 10:17:36] local.DEBUG: max nro_ordenlibertad generada 3852  
+[2021-05-14 10:17:36] local.DEBUG: id_deposito a actualizar 2230  
+[2021-05-14 10:17:36] local.DEBUG: update nro_ordenlibertad 3852  
+[2021-05-14 10:17:36] local.DEBUG: notifica 3852  
+[2021-05-14 10:17:44] local.DEBUG: fecha 2021-05-14 10:17:44  
+[2021-05-14 10:17:44] local.DEBUG: max nro_ordenlibertad generada 3853  
+[2021-05-14 10:17:44] local.DEBUG: id_deposito a actualizar 2234  
+[2021-05-14 10:17:44] local.DEBUG: update nro_ordenlibertad 3853  
+[2021-05-14 10:17:44] local.DEBUG: notifica 3853  
+[2021-05-14 10:29:32] local.DEBUG: pago registrado 537  
+[2021-05-14 11:16:53] local.DEBUG: fecha 2021-05-14 11:16:53  
+[2021-05-14 11:16:53] local.DEBUG: max nro_ordenlibertad generada 3854  
+[2021-05-14 11:16:53] local.DEBUG: id_deposito a actualizar 2307  
+[2021-05-14 11:16:53] local.DEBUG: update nro_ordenlibertad 3854  
+[2021-05-14 11:16:53] local.DEBUG: notifica 3854  
+[2021-05-14 11:17:01] local.DEBUG: fecha 2021-05-14 11:17:01  
+[2021-05-14 11:17:01] local.DEBUG: max nro_ordenlibertad generada 3855  
+[2021-05-14 11:17:01] local.DEBUG: id_deposito a actualizar 2298  
+[2021-05-14 11:17:01] local.DEBUG: update nro_ordenlibertad 3855  
+[2021-05-14 11:17:01] local.DEBUG: notifica 3855  
+[2021-05-14 11:45:50] local.DEBUG: extorno 00065220  
+[2021-05-14 11:53:48] local.DEBUG: pago registrado 538  
+[2021-05-14 14:16:13] local.DEBUG: pago registrado 539  
+[2021-05-14 14:29:47] local.DEBUG: pago registrado 540  
+[2021-05-14 14:31:36] local.DEBUG: pago registrado 541  
+[2021-05-14 14:34:43] local.DEBUG: pago registrado 542  
+[2021-05-14 14:35:01] local.DEBUG: fecha 2021-05-14 14:35:01  
+[2021-05-14 14:35:01] local.DEBUG: max nro_ordenlibertad generada 3856  
+[2021-05-14 14:35:01] local.DEBUG: id_deposito a actualizar 2320  
+[2021-05-14 14:35:01] local.DEBUG: update nro_ordenlibertad 3856  
+[2021-05-14 14:35:02] local.DEBUG: notifica 3856  
+[2021-05-14 14:35:15] local.DEBUG: fecha 2021-05-14 14:35:15  
+[2021-05-14 14:35:15] local.DEBUG: max nro_ordenlibertad generada 3857  
+[2021-05-14 14:35:15] local.DEBUG: id_deposito a actualizar 2308  
+[2021-05-14 14:35:16] local.DEBUG: update nro_ordenlibertad 3857  
+[2021-05-14 14:35:17] local.DEBUG: notifica 3857  
+[2021-05-14 14:35:24] local.DEBUG: fecha 2021-05-14 14:35:24  
+[2021-05-14 14:35:24] local.DEBUG: max nro_ordenlibertad generada 3858  
+[2021-05-14 14:35:24] local.DEBUG: id_deposito a actualizar 2312  
+[2021-05-14 14:35:24] local.DEBUG: update nro_ordenlibertad 3858  
+[2021-05-14 14:35:24] local.DEBUG: notifica 3858  
+[2021-05-14 14:35:31] local.DEBUG: fecha 2021-05-14 14:35:31  
+[2021-05-14 14:35:31] local.DEBUG: max nro_ordenlibertad generada 3859  
+[2021-05-14 14:35:31] local.DEBUG: id_deposito a actualizar 2314  
+[2021-05-14 14:35:31] local.DEBUG: update nro_ordenlibertad 3859  
+[2021-05-14 14:35:31] local.DEBUG: notifica 3859  
+[2021-05-14 14:35:37] local.DEBUG: fecha 2021-05-14 14:35:37  
+[2021-05-14 14:35:37] local.DEBUG: max nro_ordenlibertad generada 3860  
+[2021-05-14 14:35:37] local.DEBUG: id_deposito a actualizar 2315  
+[2021-05-14 14:35:37] local.DEBUG: update nro_ordenlibertad 3860  
+[2021-05-14 14:35:37] local.DEBUG: notifica 3860  
+[2021-05-14 15:38:34] local.DEBUG: fecha 2021-05-14 15:38:34  
+[2021-05-14 15:38:34] local.DEBUG: max nro_ordenlibertad generada 3861  
+[2021-05-14 15:38:34] local.DEBUG: id_deposito a actualizar 2313  
+[2021-05-14 15:38:34] local.DEBUG: update nro_ordenlibertad 3861  
+[2021-05-14 15:38:34] local.DEBUG: notifica 3861  
+[2021-05-14 15:41:28] local.DEBUG: extorno 00065043  
+[2021-05-14 16:06:40] local.DEBUG: pago registrado 543  
+[2021-05-15 14:23:29] local.DEBUG: extorno 00065550  
+[2021-05-17 08:34:05] local.DEBUG: fecha 2021-05-17 08:34:05  
+[2021-05-17 08:34:05] local.DEBUG: max nro_ordenlibertad generada 3862  
+[2021-05-17 08:34:05] local.DEBUG: id_deposito a actualizar 2317  
+[2021-05-17 08:34:05] local.DEBUG: update nro_ordenlibertad 3862  
+[2021-05-17 08:34:05] local.DEBUG: notifica 3862  
+[2021-05-17 08:38:38] local.DEBUG: fecha 2021-05-17 08:38:38  
+[2021-05-17 08:38:38] local.DEBUG: max nro_ordenlibertad generada 3863  
+[2021-05-17 08:38:38] local.DEBUG: id_deposito a actualizar 2273  
+[2021-05-17 08:38:38] local.DEBUG: update nro_ordenlibertad 3863  
+[2021-05-17 08:38:38] local.DEBUG: notifica 3863  
+[2021-05-17 09:28:05] local.DEBUG: fecha 2021-05-17 09:28:05  
+[2021-05-17 09:28:05] local.DEBUG: max nro_ordenlibertad generada 3864  
+[2021-05-17 09:28:05] local.DEBUG: id_deposito a actualizar 2311  
+[2021-05-17 09:28:05] local.DEBUG: update nro_ordenlibertad 3864  
+[2021-05-17 09:28:05] local.DEBUG: notifica 3864  
+[2021-05-17 10:04:41] local.DEBUG: pago registrado 544  
+[2021-05-17 10:51:57] local.DEBUG: pago registrado 545  
+[2021-05-17 11:12:58] local.DEBUG: fecha 2021-05-17 11:12:58  
+[2021-05-17 11:12:58] local.DEBUG: max nro_ordenlibertad generada 3865  
+[2021-05-17 11:12:58] local.DEBUG: id_deposito a actualizar 2310  
+[2021-05-17 11:12:58] local.DEBUG: update nro_ordenlibertad 3865  
+[2021-05-17 11:12:58] local.DEBUG: notifica 3865  
+[2021-05-17 11:13:06] local.DEBUG: fecha 2021-05-17 11:13:06  
+[2021-05-17 11:13:06] local.DEBUG: max nro_ordenlibertad generada 3866  
+[2021-05-17 11:13:06] local.DEBUG: id_deposito a actualizar 2265  
+[2021-05-17 11:13:07] local.DEBUG: update nro_ordenlibertad 3866  
+[2021-05-17 11:13:07] local.DEBUG: notifica 3866  
+[2021-05-17 11:22:47] local.DEBUG: fecha 2021-05-17 11:22:47  
+[2021-05-17 11:22:47] local.DEBUG: max nro_ordenlibertad generada 3867  
+[2021-05-17 11:22:47] local.DEBUG: id_deposito a actualizar 2319  
+[2021-05-17 11:22:47] local.DEBUG: update nro_ordenlibertad 3867  
+[2021-05-17 11:22:47] local.DEBUG: notifica 3867  
+[2021-05-17 11:25:17] local.DEBUG: fecha 2021-05-17 11:25:17  
+[2021-05-17 11:25:17] local.DEBUG: max nro_ordenlibertad generada 3868  
+[2021-05-17 11:25:17] local.DEBUG: id_deposito a actualizar 2306  
+[2021-05-17 11:25:17] local.DEBUG: update nro_ordenlibertad 3868  
+[2021-05-17 11:25:17] local.DEBUG: notifica 3868  
+[2021-05-17 11:40:24] local.DEBUG: pago registrado 546  
+[2021-05-17 11:42:44] local.DEBUG: fecha 2021-05-17 11:42:44  
+[2021-05-17 11:42:44] local.DEBUG: max nro_ordenlibertad generada 3869  
+[2021-05-17 11:42:44] local.DEBUG: id_deposito a actualizar 2321  
+[2021-05-17 11:42:44] local.DEBUG: update nro_ordenlibertad 3869  
+[2021-05-17 11:42:44] local.DEBUG: notifica 3869  
+[2021-05-17 12:04:56] local.DEBUG: extorno 00066000  
+[2021-05-17 13:18:32] local.DEBUG: pago registrado 547  
+[2021-05-17 13:21:05] local.DEBUG: pago registrado 548  
+[2021-05-17 13:23:15] local.DEBUG: pago registrado 549  
+[2021-05-17 13:33:40] local.DEBUG: pago registrado 550  
+[2021-05-17 13:35:50] local.DEBUG: pago registrado 551  
+[2021-05-17 13:37:43] local.DEBUG: pago registrado 552  
+[2021-05-17 13:45:38] local.DEBUG: pago registrado 553  
+[2021-05-17 13:51:05] local.DEBUG: pago registrado 554  
+[2021-05-17 14:02:03] local.DEBUG: extorno 00065989  
+[2021-05-17 14:05:29] local.DEBUG: fecha 2021-05-17 14:05:29  
+[2021-05-17 14:05:29] local.DEBUG: max nro_ordenlibertad generada 3870  
+[2021-05-17 14:05:29] local.DEBUG: id_deposito a actualizar 1870  
+[2021-05-17 14:05:29] local.DEBUG: update nro_ordenlibertad 3870  
+[2021-05-17 14:05:29] local.DEBUG: notifica 3870  
+[2021-05-17 14:19:09] local.DEBUG: fecha 2021-05-17 14:19:09  
+[2021-05-17 14:19:09] local.DEBUG: max nro_ordenlibertad generada 3871  
+[2021-05-17 14:19:09] local.DEBUG: id_deposito a actualizar 2335  
+[2021-05-17 14:19:09] local.DEBUG: update nro_ordenlibertad 3871  
+[2021-05-17 14:19:09] local.DEBUG: notifica 3871  
+[2021-05-17 14:19:15] local.DEBUG: fecha 2021-05-17 14:19:15  
+[2021-05-17 14:19:15] local.DEBUG: max nro_ordenlibertad generada 3872  
+[2021-05-17 14:19:15] local.DEBUG: id_deposito a actualizar 2333  
+[2021-05-17 14:19:15] local.DEBUG: update nro_ordenlibertad 3872  
+[2021-05-17 14:19:15] local.DEBUG: notifica 3872  
+[2021-05-17 14:19:20] local.DEBUG: fecha 2021-05-17 14:19:20  
+[2021-05-17 14:19:20] local.DEBUG: max nro_ordenlibertad generada 3873  
+[2021-05-17 14:19:20] local.DEBUG: id_deposito a actualizar 2325  
+[2021-05-17 14:19:20] local.DEBUG: update nro_ordenlibertad 3873  
+[2021-05-17 14:19:20] local.DEBUG: notifica 3873  
+[2021-05-17 14:19:26] local.DEBUG: fecha 2021-05-17 14:19:26  
+[2021-05-17 14:19:26] local.DEBUG: max nro_ordenlibertad generada 3874  
+[2021-05-17 14:19:26] local.DEBUG: id_deposito a actualizar 2329  
+[2021-05-17 14:19:26] local.DEBUG: update nro_ordenlibertad 3874  
+[2021-05-17 14:19:26] local.DEBUG: notifica 3874  
+[2021-05-17 14:19:35] local.DEBUG: fecha 2021-05-17 14:19:35  
+[2021-05-17 14:19:35] local.DEBUG: max nro_ordenlibertad generada 3875  
+[2021-05-17 14:19:35] local.DEBUG: id_deposito a actualizar 2330  
+[2021-05-17 14:19:35] local.DEBUG: update nro_ordenlibertad 3875  
+[2021-05-17 14:19:35] local.DEBUG: notifica 3875  
+[2021-05-17 14:19:41] local.DEBUG: fecha 2021-05-17 14:19:41  
+[2021-05-17 14:19:41] local.DEBUG: max nro_ordenlibertad generada 3876  
+[2021-05-17 14:19:41] local.DEBUG: id_deposito a actualizar 2332  
+[2021-05-17 14:19:41] local.DEBUG: update nro_ordenlibertad 3876  
+[2021-05-17 14:19:41] local.DEBUG: notifica 3876  
+[2021-05-17 14:19:47] local.DEBUG: fecha 2021-05-17 14:19:47  
+[2021-05-17 14:19:47] local.DEBUG: max nro_ordenlibertad generada 3877  
+[2021-05-17 14:19:47] local.DEBUG: id_deposito a actualizar 2327  
+[2021-05-17 14:19:47] local.DEBUG: update nro_ordenlibertad 3877  
+[2021-05-17 14:19:47] local.DEBUG: notifica 3877  
+[2021-05-17 14:53:02] local.DEBUG: pago registrado 555  
+[2021-05-17 15:33:45] local.DEBUG: pago registrado 556  
+[2021-05-17 15:44:37] local.DEBUG: fecha 2021-05-17 15:44:37  
+[2021-05-17 15:44:37] local.DEBUG: max nro_ordenlibertad generada 3878  
+[2021-05-17 15:44:37] local.DEBUG: id_deposito a actualizar 2322  
+[2021-05-17 15:44:37] local.DEBUG: update nro_ordenlibertad 3878  
+[2021-05-17 15:44:37] local.DEBUG: notifica 3878  
+[2021-05-17 15:44:45] local.DEBUG: fecha 2021-05-17 15:44:45  
+[2021-05-17 15:44:45] local.DEBUG: max nro_ordenlibertad generada 3879  
+[2021-05-17 15:44:45] local.DEBUG: id_deposito a actualizar 2300  
+[2021-05-17 15:44:45] local.DEBUG: update nro_ordenlibertad 3879  
+[2021-05-17 15:44:45] local.DEBUG: notifica 3879  
+[2021-05-17 15:48:24] local.DEBUG: extorno 00066147  
+[2021-05-17 15:48:37] local.DEBUG: extorno 00066149  
+[2021-05-17 15:49:42] local.DEBUG: fecha 2021-05-17 15:49:42  
+[2021-05-17 15:49:42] local.DEBUG: max nro_ordenlibertad generada 3880  
+[2021-05-17 15:49:42] local.DEBUG: id_deposito a actualizar 2323  
+[2021-05-17 15:49:42] local.DEBUG: update nro_ordenlibertad 3880  
+[2021-05-17 15:49:42] local.DEBUG: notifica 3880  
+[2021-05-17 16:56:32] local.DEBUG: extorno 00065781  
+[2021-05-18 10:21:24] local.DEBUG: fecha 2021-05-18 10:21:24  
+[2021-05-18 10:21:24] local.DEBUG: max nro_ordenlibertad generada 3881  
+[2021-05-18 10:21:24] local.DEBUG: id_deposito a actualizar 2340  
+[2021-05-18 10:21:24] local.DEBUG: update nro_ordenlibertad 3881  
+[2021-05-18 10:21:24] local.DEBUG: notifica 3881  
+[2021-05-18 11:45:50] local.DEBUG: pago registrado 557  
+[2021-05-18 11:53:32] local.DEBUG: pago registrado 558  
+[2021-05-18 12:08:16] local.DEBUG: extorno 00066900  
+[2021-05-18 12:15:50] local.DEBUG: fecha 2021-05-18 12:15:50  
+[2021-05-18 12:15:50] local.DEBUG: max nro_ordenlibertad generada 3882  
+[2021-05-18 12:15:50] local.DEBUG: id_deposito a actualizar 2345  
+[2021-05-18 12:15:50] local.DEBUG: update nro_ordenlibertad 3882  
+[2021-05-18 12:15:50] local.DEBUG: notifica 3882  
+[2021-05-18 12:15:58] local.DEBUG: fecha 2021-05-18 12:15:58  
+[2021-05-18 12:15:58] local.DEBUG: max nro_ordenlibertad generada 3883  
+[2021-05-18 12:15:58] local.DEBUG: id_deposito a actualizar 2342  
+[2021-05-18 12:15:58] local.DEBUG: update nro_ordenlibertad 3883  
+[2021-05-18 12:15:58] local.DEBUG: notifica 3883  
+[2021-05-18 12:17:56] local.DEBUG: pago registrado 559  
+[2021-05-18 12:41:01] local.DEBUG: fecha 2021-05-18 12:41:01  
+[2021-05-18 12:41:01] local.DEBUG: max nro_ordenlibertad generada 3884  
+[2021-05-18 12:41:01] local.DEBUG: id_deposito a actualizar 2283  
+[2021-05-18 12:41:01] local.DEBUG: update nro_ordenlibertad 3884  
+[2021-05-18 12:41:01] local.DEBUG: notifica 3884  
+[2021-05-18 12:41:07] local.DEBUG: fecha 2021-05-18 12:41:07  
+[2021-05-18 12:41:07] local.DEBUG: max nro_ordenlibertad generada 3885  
+[2021-05-18 12:41:07] local.DEBUG: id_deposito a actualizar 2339  
+[2021-05-18 12:41:07] local.DEBUG: update nro_ordenlibertad 3885  
+[2021-05-18 12:41:08] local.DEBUG: notifica 3885  
+[2021-05-18 12:52:55] local.DEBUG: pago registrado 560  
+[2021-05-18 13:15:57] local.DEBUG: pago registrado 561  
+[2021-05-18 14:24:33] local.DEBUG: fecha 2021-05-18 14:24:33  
+[2021-05-18 14:24:33] local.DEBUG: max nro_ordenlibertad generada 3886  
+[2021-05-18 14:24:33] local.DEBUG: id_deposito a actualizar 2347  
+[2021-05-18 14:24:33] local.DEBUG: update nro_ordenlibertad 3886  
+[2021-05-18 14:24:33] local.DEBUG: notifica 3886  
+[2021-05-18 14:24:40] local.DEBUG: fecha 2021-05-18 14:24:40  
+[2021-05-18 14:24:40] local.DEBUG: max nro_ordenlibertad generada 3887  
+[2021-05-18 14:24:40] local.DEBUG: id_deposito a actualizar 2338  
+[2021-05-18 14:24:40] local.DEBUG: update nro_ordenlibertad 3887  
+[2021-05-18 14:24:40] local.DEBUG: notifica 3887  
+[2021-05-18 14:40:07] local.DEBUG: extorno 00066953  
+[2021-05-18 14:42:36] local.DEBUG: extorno 00067130  
+[2021-05-18 14:42:55] local.DEBUG: extorno 00066945  
+[2021-05-18 14:43:26] local.DEBUG: pago registrado 562  
+[2021-05-18 15:00:43] local.DEBUG: pago registrado 563  
+[2021-05-18 15:05:34] local.DEBUG: pago registrado 564  
+[2021-05-18 15:49:40] local.DEBUG: extorno 00067053  
+[2021-05-19 09:43:43] local.DEBUG: pago registrado 565  
+[2021-05-19 09:52:25] local.DEBUG: extorno 00067374  
+[2021-05-19 09:52:33] local.DEBUG: extorno 00067427  
+[2021-05-19 11:10:24] local.DEBUG: extorno 00067597  
+[2021-05-19 11:44:41] local.DEBUG: fecha 2021-05-19 11:44:41  
+[2021-05-19 11:44:41] local.DEBUG: max nro_ordenlibertad generada 3888  
+[2021-05-19 11:44:41] local.DEBUG: id_deposito a actualizar 2349  
+[2021-05-19 11:44:41] local.DEBUG: update nro_ordenlibertad 3888  
+[2021-05-19 11:44:41] local.DEBUG: notifica 3888  
+[2021-05-19 11:44:52] local.DEBUG: fecha 2021-05-19 11:44:52  
+[2021-05-19 11:44:52] local.DEBUG: max nro_ordenlibertad generada 3889  
+[2021-05-19 11:44:52] local.DEBUG: id_deposito a actualizar 2348  
+[2021-05-19 11:44:52] local.DEBUG: update nro_ordenlibertad 3889  
+[2021-05-19 11:44:52] local.DEBUG: notifica 3889  
+[2021-05-19 11:44:59] local.DEBUG: fecha 2021-05-19 11:44:59  
+[2021-05-19 11:44:59] local.DEBUG: max nro_ordenlibertad generada 3890  
+[2021-05-19 11:44:59] local.DEBUG: id_deposito a actualizar 2346  
+[2021-05-19 11:44:59] local.DEBUG: update nro_ordenlibertad 3890  
+[2021-05-19 11:44:59] local.DEBUG: notifica 3890  
+[2021-05-19 11:45:05] local.DEBUG: fecha 2021-05-19 11:45:05  
+[2021-05-19 11:45:05] local.DEBUG: max nro_ordenlibertad generada 3891  
+[2021-05-19 11:45:05] local.DEBUG: id_deposito a actualizar 2344  
+[2021-05-19 11:45:05] local.DEBUG: update nro_ordenlibertad 3891  
+[2021-05-19 11:45:05] local.DEBUG: notifica 3891  
+[2021-05-19 11:46:28] local.DEBUG: extorno 00067680  
+[2021-05-19 11:53:51] local.DEBUG: pago registrado 566  
+[2021-05-19 12:08:02] local.DEBUG: pago registrado 567  
+[2021-05-19 12:10:24] local.DEBUG: pago registrado 568  
+[2021-05-19 12:18:10] local.DEBUG: pago registrado 569  
+[2021-05-19 12:33:49] local.DEBUG: extorno 00067761  
+[2021-05-19 12:45:08] local.DEBUG: fecha 2021-05-19 12:45:08  
+[2021-05-19 12:45:08] local.DEBUG: max nro_ordenlibertad generada 3892  
+[2021-05-19 12:45:08] local.DEBUG: id_deposito a actualizar 2355  
+[2021-05-19 12:45:08] local.DEBUG: update nro_ordenlibertad 3892  
+[2021-05-19 12:45:08] local.DEBUG: notifica 3892  
+[2021-05-19 12:45:15] local.DEBUG: fecha 2021-05-19 12:45:15  
+[2021-05-19 12:45:15] local.DEBUG: max nro_ordenlibertad generada 3893  
+[2021-05-19 12:45:15] local.DEBUG: id_deposito a actualizar 2354  
+[2021-05-19 12:45:15] local.DEBUG: update nro_ordenlibertad 3893  
+[2021-05-19 12:45:15] local.DEBUG: notifica 3893  
+[2021-05-19 12:45:20] local.DEBUG: fecha 2021-05-19 12:45:20  
+[2021-05-19 12:45:20] local.DEBUG: max nro_ordenlibertad generada 3894  
+[2021-05-19 12:45:20] local.DEBUG: id_deposito a actualizar 2352  
+[2021-05-19 12:45:20] local.DEBUG: update nro_ordenlibertad 3894  
+[2021-05-19 12:45:20] local.DEBUG: notifica 3894  
+[2021-05-19 12:45:25] local.DEBUG: fecha 2021-05-19 12:45:25  
+[2021-05-19 12:45:25] local.DEBUG: max nro_ordenlibertad generada 3895  
+[2021-05-19 12:45:25] local.DEBUG: id_deposito a actualizar 2343  
+[2021-05-19 12:45:25] local.DEBUG: update nro_ordenlibertad 3895  
+[2021-05-19 12:45:25] local.DEBUG: notifica 3895  
+[2021-05-19 13:32:05] local.DEBUG: extorno 00067474  
+[2021-05-19 13:35:59] local.DEBUG: pago registrado 570  
+[2021-05-19 13:50:07] local.DEBUG: pago registrado 571  
+[2021-05-19 14:04:11] local.DEBUG: fecha 2021-05-19 14:04:11  
+[2021-05-19 14:04:11] local.DEBUG: max nro_ordenlibertad generada 3896  
+[2021-05-19 14:04:11] local.DEBUG: id_deposito a actualizar 2361  
+[2021-05-19 14:04:11] local.DEBUG: update nro_ordenlibertad 3896  
+[2021-05-19 14:04:11] local.DEBUG: notifica 3896  
+[2021-05-19 14:04:19] local.DEBUG: fecha 2021-05-19 14:04:19  
+[2021-05-19 14:04:19] local.DEBUG: max nro_ordenlibertad generada 3897  
+[2021-05-19 14:04:19] local.DEBUG: id_deposito a actualizar 2356  
+[2021-05-19 14:04:19] local.DEBUG: update nro_ordenlibertad 3897  
+[2021-05-19 14:04:19] local.DEBUG: notifica 3897  
+[2021-05-19 14:50:19] local.DEBUG: pago registrado 572  
+[2021-05-19 15:03:13] local.DEBUG: fecha 2021-05-19 15:03:13  
+[2021-05-19 15:03:13] local.DEBUG: max nro_ordenlibertad generada 3898  
+[2021-05-19 15:03:13] local.DEBUG: id_deposito a actualizar 2360  
+[2021-05-19 15:03:13] local.DEBUG: update nro_ordenlibertad 3898  
+[2021-05-19 15:03:13] local.DEBUG: notifica 3898  
+[2021-05-19 15:15:08] local.DEBUG: pago registrado 573  
+[2021-05-19 15:20:52] local.DEBUG: pago registrado 574  
+[2021-05-19 15:31:04] local.DEBUG: pago registrado 575  
+[2021-05-19 15:40:53] local.DEBUG: fecha 2021-05-19 15:40:53  
+[2021-05-19 15:40:53] local.DEBUG: max nro_ordenlibertad generada 3899  
+[2021-05-19 15:40:53] local.DEBUG: id_deposito a actualizar 2359  
+[2021-05-19 15:40:53] local.DEBUG: update nro_ordenlibertad 3899  
+[2021-05-19 15:40:53] local.DEBUG: notifica 3899  
+[2021-05-19 15:40:59] local.DEBUG: fecha 2021-05-19 15:40:59  
+[2021-05-19 15:40:59] local.DEBUG: max nro_ordenlibertad generada 3900  
+[2021-05-19 15:40:59] local.DEBUG: id_deposito a actualizar 2353  
+[2021-05-19 15:40:59] local.DEBUG: update nro_ordenlibertad 3900  
+[2021-05-19 15:40:59] local.DEBUG: notifica 3900  
+[2021-05-19 15:41:04] local.DEBUG: fecha 2021-05-19 15:41:04  
+[2021-05-19 15:41:04] local.DEBUG: max nro_ordenlibertad generada 3901  
+[2021-05-19 15:41:04] local.DEBUG: id_deposito a actualizar 2358  
+[2021-05-19 15:41:04] local.DEBUG: update nro_ordenlibertad 3901  
+[2021-05-19 15:41:04] local.DEBUG: notifica 3901  
+[2021-05-20 08:41:47] local.DEBUG: extorno 00068036  
+[2021-05-20 10:18:36] local.DEBUG: pago registrado 576  
+[2021-05-20 11:26:41] local.DEBUG: pago registrado 577  
+[2021-05-20 11:29:07] local.DEBUG: pago registrado 578  
+[2021-05-20 11:29:53] local.DEBUG: fecha 2021-05-20 11:29:53  
+[2021-05-20 11:29:53] local.DEBUG: max nro_ordenlibertad generada 3902  
+[2021-05-20 11:29:53] local.DEBUG: id_deposito a actualizar 2365  
+[2021-05-20 11:29:53] local.DEBUG: update nro_ordenlibertad 3902  
+[2021-05-20 11:29:53] local.DEBUG: notifica 3902  
+[2021-05-20 11:30:04] local.DEBUG: fecha 2021-05-20 11:30:04  
+[2021-05-20 11:30:04] local.DEBUG: max nro_ordenlibertad generada 3903  
+[2021-05-20 11:30:04] local.DEBUG: id_deposito a actualizar 2357  
+[2021-05-20 11:30:04] local.DEBUG: update nro_ordenlibertad 3903  
+[2021-05-20 11:30:04] local.DEBUG: notifica 3903  
+[2021-05-20 11:30:10] local.DEBUG: fecha 2021-05-20 11:30:10  
+[2021-05-20 11:30:10] local.DEBUG: max nro_ordenlibertad generada 3904  
+[2021-05-20 11:30:10] local.DEBUG: id_deposito a actualizar 2362  
+[2021-05-20 11:30:10] local.DEBUG: update nro_ordenlibertad 3904  
+[2021-05-20 11:30:10] local.DEBUG: notifica 3904  
+[2021-05-20 11:48:32] local.DEBUG: extorno 00068122  
+[2021-05-20 11:48:42] local.DEBUG: extorno 00068027  
+[2021-05-20 11:49:54] local.DEBUG: extorno 00068079  
+[2021-05-20 11:50:11] local.DEBUG: extorno 00068274  
+[2021-05-20 12:22:48] local.DEBUG: extorno 00068439  
+[2021-05-20 13:10:11] local.DEBUG: pago registrado 579  
+[2021-05-20 13:47:03] local.DEBUG: pago registrado 580  
+[2021-05-20 13:55:43] local.DEBUG: pago registrado 581  
+[2021-05-20 13:58:48] local.DEBUG: pago registrado 582  
+[2021-05-20 14:01:39] local.DEBUG: extorno 00068550  
+[2021-05-20 14:01:55] local.DEBUG: extorno 00068551  
+[2021-05-20 14:02:04] local.DEBUG: extorno 00068552  
+[2021-05-20 14:03:04] local.DEBUG: pago registrado 583  
+[2021-05-20 14:18:04] local.DEBUG: fecha 2021-05-20 14:18:04  
+[2021-05-20 14:18:04] local.DEBUG: max nro_ordenlibertad generada 3905  
+[2021-05-20 14:18:04] local.DEBUG: id_deposito a actualizar 2373  
+[2021-05-20 14:18:04] local.DEBUG: update nro_ordenlibertad 3905  
+[2021-05-20 14:18:04] local.DEBUG: notifica 3905  
+[2021-05-20 14:18:10] local.DEBUG: fecha 2021-05-20 14:18:10  
+[2021-05-20 14:18:10] local.DEBUG: max nro_ordenlibertad generada 3906  
+[2021-05-20 14:18:10] local.DEBUG: id_deposito a actualizar 2364  
+[2021-05-20 14:18:10] local.DEBUG: update nro_ordenlibertad 3906  
+[2021-05-20 14:18:10] local.DEBUG: notifica 3906  
+[2021-05-20 14:18:16] local.DEBUG: fecha 2021-05-20 14:18:16  
+[2021-05-20 14:18:16] local.DEBUG: max nro_ordenlibertad generada 3907  
+[2021-05-20 14:18:16] local.DEBUG: id_deposito a actualizar 2369  
+[2021-05-20 14:18:16] local.DEBUG: update nro_ordenlibertad 3907  
+[2021-05-20 14:18:16] local.DEBUG: notifica 3907  
+[2021-05-20 14:18:21] local.DEBUG: fecha 2021-05-20 14:18:21  
+[2021-05-20 14:18:21] local.DEBUG: max nro_ordenlibertad generada 3908  
+[2021-05-20 14:18:21] local.DEBUG: id_deposito a actualizar 2370  
+[2021-05-20 14:18:21] local.DEBUG: update nro_ordenlibertad 3908  
+[2021-05-20 14:18:21] local.DEBUG: notifica 3908  
+[2021-05-20 14:18:26] local.DEBUG: fecha 2021-05-20 14:18:26  
+[2021-05-20 14:18:26] local.DEBUG: max nro_ordenlibertad generada 3909  
+[2021-05-20 14:18:26] local.DEBUG: id_deposito a actualizar 2371  
+[2021-05-20 14:18:26] local.DEBUG: update nro_ordenlibertad 3909  
+[2021-05-20 14:18:26] local.DEBUG: notifica 3909  
+[2021-05-20 14:37:14] local.DEBUG: pago registrado 584  
+[2021-05-20 14:39:25] local.DEBUG: pago registrado 585  
+[2021-05-20 15:07:58] local.DEBUG: extorno 00068522  
+[2021-05-20 15:11:01] local.DEBUG: pago registrado 586  
+[2021-05-20 15:36:44] local.DEBUG: fecha 2021-05-20 15:36:44  
+[2021-05-20 15:36:44] local.DEBUG: max nro_ordenlibertad generada 3910  
+[2021-05-20 15:36:44] local.DEBUG: id_deposito a actualizar 2372  
+[2021-05-20 15:36:44] local.DEBUG: update nro_ordenlibertad 3910  
+[2021-05-20 15:36:44] local.DEBUG: notifica 3910  
+[2021-05-20 15:36:51] local.DEBUG: fecha 2021-05-20 15:36:51  
+[2021-05-20 15:36:51] local.DEBUG: max nro_ordenlibertad generada 3911  
+[2021-05-20 15:36:51] local.DEBUG: id_deposito a actualizar 2367  
+[2021-05-20 15:36:51] local.DEBUG: update nro_ordenlibertad 3911  
+[2021-05-20 15:36:51] local.DEBUG: notifica 3911  
+[2021-05-20 15:36:56] local.DEBUG: fecha 2021-05-20 15:36:56  
+[2021-05-20 15:36:56] local.DEBUG: max nro_ordenlibertad generada 3912  
+[2021-05-20 15:36:56] local.DEBUG: id_deposito a actualizar 2368  
+[2021-05-20 15:36:56] local.DEBUG: update nro_ordenlibertad 3912  
+[2021-05-20 15:36:56] local.DEBUG: notifica 3912  
+[2021-05-20 15:54:51] local.DEBUG: fecha 2021-05-20 15:54:51  
+[2021-05-20 15:54:51] local.DEBUG: max nro_ordenlibertad generada 3913  
+[2021-05-20 15:54:51] local.DEBUG: id_deposito a actualizar 2376  
+[2021-05-20 15:54:51] local.DEBUG: update nro_ordenlibertad 3913  
+[2021-05-20 15:54:51] local.DEBUG: notifica 3913  
+[2021-05-20 15:59:20] local.DEBUG: fecha 2021-05-20 15:59:20  
+[2021-05-20 15:59:20] local.DEBUG: max nro_ordenlibertad generada 3914  
+[2021-05-20 15:59:20] local.DEBUG: id_deposito a actualizar 2377  
+[2021-05-20 15:59:20] local.DEBUG: update nro_ordenlibertad 3914  
+[2021-05-20 15:59:20] local.DEBUG: notifica 3914  
+[2021-05-20 16:26:55] local.DEBUG: extorno 00068402  
+[2021-05-20 17:10:33] local.DEBUG: extorno 00068321  
