@@ -3121,7 +3121,7 @@ function _asyncToGenerator(fn) { return function () { var self = this, args = ar
         "descripcion": "INFUNDADO"
       };
       Resultado[2] = {
-        "descripcion": "NULIDAD DE OFICIO"
+        "descripcion": "NULIDAD"
       };
       Resultado[3] = {
         "descripcion": "APELACION CON NULIDAD"
@@ -274834,13 +274834,13 @@ var tipo_resolucion = [
 { id: '08', descripcion: 'M20 FOTOPAPELETA-INFUNDADO-SIN DESCARGO-ENCAUZAMIENTO' },
 { id: '09', descripcion: 'M20 FOTOPAPELETA-INFUNDADO-SIN DESCARGO-ACUMULACION DE EXPEDIENTES' },
 { id: '10', descripcion: 'M20 FOTOPAPELETA-INFUNDADO-SIN DESCARGO-ACUMULACION DE EXPEDIENTES Y ENCAUZAMIENTO' },
- { id: '11', descripcion: 'OTRAS INFRACCIONES FOTOPALETA ANTIGUO PAS ENCAUZAMIENTO INFUNDADO' },
+  { id: '11', descripcion: 'OTRAS INFRACCIONES FOTOPALETA ANTIGUO PAS ENCAUZAMIENTO INFUNDADO' },
 { id: '12', descripcion: 'OTRAS INFRACCIONES FOTOPAPELETA ANTIGUO PAS INFUNDADO' },
 { id: '13', descripcion: 'OTRAS INFRACCIONES FOTOPAPELETA NUEVO PAS ENCAUZAMIENTO INFUNDADO' },
 { id: '14', descripcion: 'OTRAS INFRACCIONES FOTOPAPELETA NUEVO PAS INFUNDADO' },
 { id: '15', descripcion: 'PAPELETA MANUAL INFUNDADO NUEVO PAS' },
 { id: '16', descripcion: 'PAPELETA MANUAL INFUNDADO ENCAUZAMIENTO NUEVO PAS' },
-  { id: '17', descripcion: 'OTRAS INFRACCIONES FOTOPAPELETA ANTIGUO PAS ENCAUZAMIENTO INFUNDADO-ACUMULACION DE EXPEDIENTES' },
+    { id: '17', descripcion: 'OTRAS INFRACCIONES FOTOPAPELETA ANTIGUO PAS ENCAUZAMIENTO INFUNDADO-ACUMULACION DE EXPEDIENTES' },
 { id: '18', descripcion: 'OTRAS INFRACCIONES FOTOPAPELETA ANTIGUO PAS INFUNDADO-ACUMULACION DE EXPEDIENTES' },
 { id: '19', descripcion: 'OTRAS INFRACCIONES FOTOPAPELETA NUEVO PAS ENCAUZAMIENTO INFUNDADO-ACUMULACION DE EXPEDIENTES' },
 { id: '20', descripcion: 'OTRAS INFRACCIONES FOTOPAPELETA NUEVO PAS INFUNDADO-ACUMULACION DE EXPEDIENTES' },
@@ -274848,7 +274848,7 @@ var tipo_resolucion = [
 { id: '22', descripcion: 'PAPELETA MANUAL INFUNDADO ENCAUZAMIENTO NUEVO PAS ACUMULACION DE EXPEDIENTES' },
 { id: '23', descripcion: 'NUEVO PAS - NULIDAD - NO SE ATENDIÓ DESCARGO' },
 { id: '24', descripcion: 'NUEVO PAS - NULIDAD - NO SE ATENDIÓ DESCARGO - PAPELETA MANUAL' },
- { id: '25', descripcion: 'PAPELETA M20B INFUNDADO NUEVO PAS ENCAUZAMIENTO' },
+  { id: '25', descripcion: 'PAPELETA M20B INFUNDADO NUEVO PAS ENCAUZAMIENTO' },
 { id: '26', descripcion: 'PAPELETA M20B INFUNDADO NUEVO PAS SIN ENCAUZAMIENTO' }, */
 
 /* { id: '27', descripcion: 'RESOLUCION APELACION INFUNDADO' },
@@ -274891,6 +274891,12 @@ var tipo_resolucion = [
 }, {
   id: '48',
   descripcion: 'RESOLUCION NULIDAD DE OFICIO DESCARGO 5 DÍAS APELACION'
+}, {
+  id: '49',
+  descripcion: 'RESOLUCION NULIDAD POR CADUCIDAD TIPO PIT ELECTRONICA'
+}, {
+  id: '50',
+  descripcion: 'RESOLUCION NULIDAD POR CADUCIDAD TIPO MANUAL (A)'
 }];
 
 /***/ }),
@@ -275296,7 +275302,7 @@ vue__WEBPACK_IMPORTED_MODULE_0___default.a.use(vuetify__WEBPACK_IMPORTED_MODULE_
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
-module.exports = __webpack_require__(/*! C:\xampp\htdocs\apictc\resources\js\app.js */"./resources/js/app.js");
+module.exports = __webpack_require__(/*! C:\laragon\www\apptransporte\resources\js\app.js */"./resources/js/app.js");
 
 
 /***/ })

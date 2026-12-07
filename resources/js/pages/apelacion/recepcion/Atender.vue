@@ -384,7 +384,7 @@
                 let Resultado = new Array(3);
                 Resultado[0] = {"descripcion":"FUNDADO"};
                 Resultado[1] = {"descripcion":"INFUNDADO"};
-                Resultado[2] = {"descripcion":"NULIDAD DE OFICIO"};
+                Resultado[2] = {"descripcion":"NULIDAD"};
                 Resultado[3] = {"descripcion":"APELACION CON NULIDAD"};
                 Resultado[4] = {"descripcion":"IMPROCEDENTE POR EXTEMPORANEO"};
                 Resultado[5] = {"descripcion":"OTROS"};

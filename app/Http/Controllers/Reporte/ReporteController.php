@@ -380,6 +380,8 @@ class ReporteController extends Controller
             'expedientes'=>$expedientes,
             'usuario_encargado' => $usuario_encargado,
             'sistema_resolucion_papeleta'=>$sistema_resolucion_papeleta,
+            'notificacion_papeleta'       => $notificacion_papeleta,
+            'notificacion_papeleta_tipoa' => $notificacion_papeleta_tipoa,  
             'notificacion_resolucion'=>$notificacion_resolucion,
             'fec_noti_pap' => $fecha_entre_notif_papeleta,
             'fec_noti_res' => $fecha_entre_notif_resolucion,
