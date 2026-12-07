@@ -1,4 +1,4 @@
-@extends('reporte.apelacion.layouts.app-informeabogado')
+﻿@extends('reporte.apelacion.layouts.app-informeabogado')
 @component('reporte.apelacion.components.informeabogado.nuevoheader', [
     'periodo' => $remito->apelacion_periodo->descripcion,
     'fecha' => $remito->fecha,
@@ -7,7 +7,7 @@
 @section('content')
     @php
         $anioActual = \Carbon\Carbon::now()->format('Y');
-        $anioResolucion = \Carbon\Carbon::parse($remito->fecha)->format('Y-m-d');
+        $anioResolucion = \Carbon\Carbon::parse($remito->fecha)->format('Y');
         $nuevoIndicadorInforme = \Carbon\Carbon::parse($remito_informe->fecha)->format('Y-m-d') >= '2025-04-01' ? 'A' : '';
     @endphp
 
