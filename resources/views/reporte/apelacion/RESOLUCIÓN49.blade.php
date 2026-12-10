@@ -394,7 +394,7 @@
             <strong>
                 {{ $sistema_reclamo->sistema_reclamo_administrado->APE_NOM }}</strong> mediante
             <strong>Expediente Administrativo N° {{ $remito->reclamo_procesado->nro_reclamo }}</strong> de
-            fecha <strong>{{ $remito->getFechaFormateada($remito->reclamo_procesado->fecha) }}</strong>
+            fecha <strong>{{ \Carbon\Carbon::parse($remito->reclamo_procesado->fecha)->format('d/m/Y') }}</strong>
             contra la
             <strong>{{ $remito->getNombreResolucion(
                 $sistema_resolucion_papeleta->resolucion->FEC_RESOLUCION,
