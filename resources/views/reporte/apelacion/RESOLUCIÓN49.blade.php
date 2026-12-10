@@ -189,7 +189,7 @@
             jerárquico;
         </p>
         <p class="parrafo">
-            Que, mediante informe
+            Que, mediante informe N°
             {{ $remito_informe->numero_doc . $nuevoIndicadorInforme }}-{{ $remito->getAniobyFecha($remito_informe->fecha) }}{{ $remito->getSiglasByFecha($remito_informe->fecha) }}
             de fecha <strong> {{ \Carbon\Carbon::parse($remito_informe->fecha)->format('d/m/Y') }} </strong>, la subgerencia de
             Procedimiento Sancionador remite el Expediente Administrativo {{ $remito->reclamo_procesado->nro_reclamo }} (copia) de fecha
@@ -214,7 +214,7 @@
         </p>
         <p class="parrafo">
             Que, en el presente caso se dio inicio al procedimiento administrativo sancionador con fecha
-            {{ \Carbon\Carbon::parse($sistema_resolucion_papeleta->resolucion->FEC_RESOLUCION)->format('d/m/Y') }}, con
+            {{ $fec_noti_pap }}, con
             la notificación de la papeleta de infracción N° {{ $papeleta->NRO_PAPELETA }} de
             fecha {{ \Carbon\Carbon::parse($papeleta->FEC_PAPELETA)->format('d/m/Y') }}, en
             el lugar del domicilio de {{ $sistema_reclamo->sistema_reclamo_administrado->DIRECCION }}
@@ -255,7 +255,7 @@
             fecha {{ \Carbon\Carbon::parse($papeleta->FEC_PAPELETA)->format('d/m/Y') }}, de lo cual se
             advierte que,
             entre la fecha de inicio del procedimiento administrativo sancionador
-            {{ \Carbon\Carbon::parse($sistema_resolucion_papeleta->resolucion->FEC_RESOLUCION)->format('d/m/Y') }} y la
+            {{ $fec_noti_pap }} y la
             notificación de la resolución final de dicho procedimiento {{ \Carbon\Carbon::parse($notificacion_resolucion->FEC_ENTREGA)->format('d/m/Y') }}, ha transcurrido un
             plazo superior a los nueve (09) meses establecidos en el inciso 259.1 del artículo 259° del TUO
             de la Ley N° 27444; por lo que, habría operado la caducidad del citado procedimiento

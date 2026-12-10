@@ -186,7 +186,7 @@
             jerárquico;
         </p>
         <p class="parrafo">
-            Que, mediante informe
+            Que, mediante informe N°
             {{ $remito_informe->numero_doc . $nuevoIndicadorInforme }}-{{ $remito->getAniobyFecha($remito_informe->fecha) }}{{ $remito->getSiglasByFecha($remito_informe->fecha) }}
             de fecha <strong>{{ \Carbon\Carbon::parse($remito_informe->fecha)->format('d/m/Y') }}</strong>, la subgerencia de
             Procedimiento Sancionador remite el Expediente Administrativo N°{{ $remito->reclamo_procesado->nro_reclamo }} (copia) de fecha

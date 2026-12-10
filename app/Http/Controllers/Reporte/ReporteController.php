@@ -296,7 +296,7 @@ class ReporteController extends Controller
             $formato.= $remito->tipo;
         }
 
-        $fecha_entre_notif_papeleta = ($notificacion_papeleta) ? $this->getFechaDayMonthTextYear($notificacion_papeleta->FEC_ENTREGA) : '';
+        $fecha_entre_notif_papeleta = ($notificacion_papeleta) ? Carbon::parse($notificacion_papeleta->FEC_ENTREGA)->format('d/m/Y') : '';
         $fecha_entre_notif_resolucion = ($notificacion_resolucion) ? $this->getFechaDayMonthTextYear($notificacion_resolucion->FEC_ENTREGA) : '';
         $fecha_entre_notif_papeleta_tipo_a = ($notificacion_papeleta_tipoa) ? $this->getFechaDayMonthTextYear($notificacion_papeleta_tipoa->FEC_ENTREGA) : '';
         $fecha_entre_notif_resolucion_tipo_a = ($notificacion_resolucion_tipoa) ? $this->getFechaDayMonthTextYear($notificacion_resolucion_tipoa->FEC_ENTREGA) : '';
@@ -381,7 +381,7 @@ class ReporteController extends Controller
             'usuario_encargado' => $usuario_encargado,
             'sistema_resolucion_papeleta'=>$sistema_resolucion_papeleta,
             'notificacion_papeleta'       => $notificacion_papeleta,
-            'notificacion_papeleta_tipoa' => $notificacion_papeleta_tipoa,  
+            'notificacion_papeleta_tipoa' => $notificacion_papeleta_tipoa,
             'notificacion_resolucion'=>$notificacion_resolucion,
             'fec_noti_pap' => $fecha_entre_notif_papeleta,
             'fec_noti_res' => $fecha_entre_notif_resolucion,
