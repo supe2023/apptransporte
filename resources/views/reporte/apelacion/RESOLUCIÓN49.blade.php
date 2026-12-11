@@ -390,7 +390,7 @@
             antes de la emisión del acto administrativo materia de nulidad; en mérito a los fundamentos
             fácticos y de derecho expuestos en la parte considerativa de la presente Resolución.
         </p>
-        <p class="parrafo"><strong>ARTÍCULO SEGUNDO.-</strong> <strong>CARECE DE OBJETO </strong> interpuesto por
+        <p class="parrafo"><strong>ARTÍCULO SEGUNDO.-</strong> <strong>CARECE DE OBJETO </strong> un pronunciamiento respecto al recurso inpugnatorio interpuesto por
             <strong>
                 {{ $sistema_reclamo->sistema_reclamo_administrado->APE_NOM }}</strong> mediante
             <strong>Expediente Administrativo N° {{ $remito->reclamo_procesado->nro_reclamo }}</strong> de
