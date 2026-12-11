@@ -66,7 +66,8 @@
     }
 
     p.seccion {
-        font-weight: bold
+        font-weight: bold;
+        page-break-after: avoid
     }
 
     .ajuste {

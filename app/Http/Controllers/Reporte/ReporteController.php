@@ -375,7 +375,7 @@ class ReporteController extends Controller
             return $pdf->stream();
         }
 
-        $pdf = PDF::loadView('reporte.apelacion.'.$formato,[
+        $html = view('reporte.apelacion.'.$formato,[
             'remito'=>$remito,
             'expedientes'=>$expedientes,
             'usuario_encargado' => $usuario_encargado,
@@ -393,7 +393,17 @@ class ReporteController extends Controller
             'sistema_reclamo'=>$sistema_reclamo,
             'papeleta'=>$papeleta,
             'pagos'=>$arreglopagos
-        ]);
+        ])->render();
+
+        // dompdf 0.8 trata el espacio en blanco que rodea a los <p> como contenido:
+        // - después de </p>: es una línea vacía; si no entra al final de la hoja, manda el párrafo
+        //   anterior COMPLETO a la página siguiente aunque cupiera.
+        // - antes de <p> (p. ej. después del sello vistogft): impide que se junten los márgenes de los
+        //   dos párrafos y queda un "enter" extra.
+        // Quitar ese espacio no cambia el texto del documento.
+        $html = preg_replace(['#</p>\s+#', '#\s+(?=<p[\s>])#'], ['</p>', ''], $html);
+
+        $pdf = PDF::loadHTML($html);
 
         $context = stream_context_create([
             'ssl' => [
