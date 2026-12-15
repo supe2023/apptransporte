@@ -252,7 +252,7 @@
             fecha {{ \Carbon\Carbon::parse($papeleta->FEC_PAPELETA)->format('d/m/Y') }}, de lo cual se
             advierte que,
             entre la fecha de inicio del procedimiento administrativo sancionador
-            {{ \Carbon\Carbon::parse($sistema_resolucion_papeleta->resolucion->FEC_RESOLUCION)->format('d/m/Y') }} y la
+            {{ \Carbon\Carbon::parse($papeleta->FEC_PAPELETA)->format('d/m/Y') }} y la
             notificación de la resolución final de dicho procedimiento {{ \Carbon\Carbon::parse($notificacion_resolucion->FEC_ENTREGA)->format('d/m/Y') }}, ha transcurrido un plazo
             superior a los nueve (09) meses establecidos en el inciso 259.1 del artículo 259° del TUO de la Ley N°
             27444; por lo que, habría operado la caducidad del procedimiento administrativo sancionador iniciado
@@ -387,7 +387,7 @@
             antes de la emisión del acto administrativo materia de nulidad; en mérito a los fundamentos
             fácticos y de derecho expuestos en la parte considerativa de la presente Resolución.
         </p>
-        <p class="parrafo"><strong>ARTÍCULO SEGUNDO.-</strong> <strong>CARECE DE OBJETO UN PROCEDIMIENTO</strong> interpuesto por
+        <p class="parrafo"><strong>ARTÍCULO SEGUNDO.-</strong> <strong>CARECE DE OBJETO UN PRONUNCIAMIENTO</strong> respecto al recurso de apelación interpuesto por
             <strong>
                 {{ $sistema_reclamo->sistema_reclamo_administrado->APE_NOM }}</strong> mediante
             <strong>Expediente Administrativo N°{{ $remito->reclamo_procesado->nro_reclamo }}</strong> de
