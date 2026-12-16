@@ -330,7 +330,7 @@
                         this.model.tipo = response.data.tipo
                         this.model.argumento_gerencia = response.data.argumento_gerencia
 
-                        const valoresEstandar = ['FUNDADO','INFUNDADO','NULIDAD DE OFICIO','APELACION CON NULIDAD','IMPROCEDENTE POR EXTEMPORANEO','OTROS',''];
+                        const valoresEstandar = ['FUNDADO','INFUNDADO','NULIDAD','NULIDAD DE OFICIO','APELACION CON NULIDAD','IMPROCEDENTE POR EXTEMPORANEO','OTROS',''];
                         if (response.data.resultado && !valoresEstandar.includes(response.data.resultado)) {
                             this.resultadoOtros = true;
                         }

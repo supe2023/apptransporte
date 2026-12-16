@@ -140,7 +140,7 @@
                         {{ $sistema_resolucion_papeleta && $sistema_resolucion_papeleta->resolucion ? $sistema_resolucion_papeleta->resolucion->NRO_RESOLUCION . $remito->getSiglasByFecha($sistema_resolucion_papeleta->resolucion->FEC_RESOLUCION) : ' ' }}</strong>,
                     relacionada a la papeleta de infracción <strong>N° {{ $papeleta->NRO_PAPELETA }}</strong>, declarando
                     <strong>{{ $remito->resultado }}</strong>
-                    @if ($remito->resultado == 'NULIDAD')
+                    @if ($remito->resultado == 'NULIDAD' || $remito->resultado == 'NULIDAD DE OFICIO')
                         de la citada resolución,
                     @else
                         el recurso planteado,
