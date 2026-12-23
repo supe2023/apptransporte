@@ -282,7 +282,7 @@
                             this.model.fechadescargo = this.formatDateToView(this.model.fechadescargo)
                         }
 
-                        const valoresEstandar = ['FUNDADO','INFUNDADO','NULIDAD DE OFICIO','APELACION CON NULIDAD','IMPROCEDENTE POR EXTEMPORANEO','OTROS',''];
+                        const valoresEstandar = ['FUNDADO','INFUNDADO','NULIDAD','NULIDAD DE OFICIO','APELACION CON NULIDAD','IMPROCEDENTE POR EXTEMPORANEO','OTROS',''];
                         if (this.model.resultado && !valoresEstandar.includes(this.model.resultado)) {
                             this.resultadoOtros = true;
                         }
@@ -397,10 +397,11 @@
                 let Resultado = new Array(3);
                 Resultado[0] = {"descripcion":"FUNDADO"};
                 Resultado[1] = {"descripcion":"INFUNDADO"};
-                Resultado[2] = {"descripcion":"NULIDAD DE OFICIO"};
-                Resultado[3] = {"descripcion":"APELACION CON NULIDAD"};
-                Resultado[4] = {"descripcion":"IMPROCEDENTE POR EXTEMPORANEO"};
-                Resultado[5] = {"descripcion":"OTROS"};
+                Resultado[2] = {"descripcion":"NULIDAD"};
+                Resultado[3] = {"descripcion":"NULIDAD DE OFICIO"};
+                Resultado[4] = {"descripcion":"APELACION CON NULIDAD"};
+                Resultado[5] = {"descripcion":"IMPROCEDENTE POR EXTEMPORANEO"};
+                Resultado[6] = {"descripcion":"OTROS"};
                 this.dataResultado = Resultado
             },
             onResultadoChange(value) {

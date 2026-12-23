@@ -54,6 +54,6 @@ export const tipo_resolucion = [
 
     { id: '47', descripcion: 'RESOLUCION NULIDAD DE OFICIO ERROR DE PLACA APELACION' },
     { id: '48', descripcion: 'RESOLUCION NULIDAD DE OFICIO DESCARGO 5 DÍAS APELACION' },
-
-
+    { id: '49', descripcion: 'RESOLUCION NULIDAD POR CADUCIDAD TIPO PIT ELECTRONICA' },
+    { id: '50', descripcion: 'RESOLUCION NULIDAD POR CADUCIDAD TIPO MANUAL (A)' },
 ];

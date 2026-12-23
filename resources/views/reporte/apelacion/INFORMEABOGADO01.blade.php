@@ -1,4 +1,4 @@
-@extends('reporte.apelacion.layouts.app-informeabogado')
+﻿@extends('reporte.apelacion.layouts.app-informeabogado')
 @component('reporte.apelacion.components.informeabogado.nuevoheader', [
     'periodo' => $remito->apelacion_periodo->descripcion,
     'fecha' => $remito->fecha,
@@ -7,7 +7,7 @@
 @section('content')
     @php
         $anioActual = \Carbon\Carbon::now()->format('Y');
-        $anioResolucion = \Carbon\Carbon::parse($remito->fecha)->format('Y-m-d');
+        $anioResolucion = \Carbon\Carbon::parse($remito->fecha)->format('Y');
         $nuevoIndicadorInforme = \Carbon\Carbon::parse($remito_informe->fecha)->format('Y-m-d') >= '2025-04-01' ? 'A' : '';
     @endphp
 
@@ -140,7 +140,12 @@
                         {{ $sistema_resolucion_papeleta && $sistema_resolucion_papeleta->resolucion ? $sistema_resolucion_papeleta->resolucion->NRO_RESOLUCION . $remito->getSiglasByFecha($sistema_resolucion_papeleta->resolucion->FEC_RESOLUCION) : ' ' }}</strong>,
                     relacionada a la papeleta de infracción <strong>N° {{ $papeleta->NRO_PAPELETA }}</strong>, declarando
                     <strong>{{ $remito->resultado }}</strong>
-                    el recurso planteado, por los fundamentos expresados en la parte considerativa
+                    @if ($remito->resultado == 'NULIDAD' || $remito->resultado == 'NULIDAD DE OFICIO')
+                        de la citada resolución,
+                    @else
+                        el recurso planteado,
+                    @endif
+                    por los fundamentos expresados en la parte considerativa
                     del citado proyecto de resolución.
                 </p>
             @endif
