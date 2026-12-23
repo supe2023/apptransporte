@@ -302,6 +302,14 @@ class RemitoController extends Controller
         $fecha_formateada = $this->getFormatDateBD($request->fecha);
         $fecha_descargo = $this->getFormatDateBD($request->fechadescargo);
 
+        $remitoTipo = $request->tipo;
+
+        if($request->tipo_documento_id==ApelacionTipoDocumento::ID_RESOLUCION_FISICO || 
+           $request->tipo_documento_id==ApelacionTipoDocumento::ID_MEMORANDO_FISICO || 
+           $request->tipo_documento_id==ApelacionTipoDocumento::ID_CARTA_FISICO){
+            $remitoTipo = '00';
+        }
+
         $model = ApelacionRemito::find($id);
         $model->fecha = $fecha_formateada.' '.date('h:i:s');
         $model->asunto = $request->asunto;
@@ -309,7 +317,7 @@ class RemitoController extends Controller
         $model->tipo_documento_id = $request->tipo_documento_id;
         $model->numero_doc = $this->getFormaNroDoc($request->numero_doc);
         $model->observacion = $request->observacion;
-        $model->tipo = $request->tipo;
+        $model->tipo = $remitoTipo;
         $model->inciso = $request->inciso;
         $model->folios = $request->folios;
         $model->autoridad = $request->autoridad;
